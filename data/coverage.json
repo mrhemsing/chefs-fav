@@ -2,14 +2,14 @@
   "asOf": "2026-11-17",
   "region": "British Columbia",
   "officialEpisodeArticlesInventoried": 99,
-  "includedEpisodes": 67,
+  "includedEpisodes": 68,
   "includedEpisodeArticles": 64,
-  "videoOnlyEpisodes": 3,
+  "videoOnlyEpisodes": 4,
   "chefOrCookEpisodeArticles": 24,
-  "recommendationAnswers": 815,
+  "recommendationAnswers": 830,
   "chefOrCookAnswers": 326,
   "excludedEntries": 173,
   "unresolvedEntries": 0,
-  "videosReviewed": 3,
+  "videosReviewed": 4,
   "completeVideoInventory": false
 }

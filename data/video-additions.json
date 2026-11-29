@@ -426,5 +426,170 @@
     "startSeconds": 149.4,
     "experience": "recommendation",
     "reviewMethod": "Spoken answer reviewed against burned-in captions and venue footage; new venue identity/address cross-checked against official website."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Habit Coffee",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://habitcoffee.com/",
+    "comment": "His regular go-to coffee shop.",
+    "startSeconds": 109.7,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Routine Coffee & Supply",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://www.routinecoffeeandsupply.com/",
+    "comment": "He calls Routine incredible.",
+    "startSeconds": 111,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Hey Happy Coffee",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://www.heyhappycoffee.com/",
+    "comment": "He recommends its breakfast sandwich.",
+    "startSeconds": 112.2,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "The Breakfast Shop",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "",
+    "comment": "He also likes this recently opened breakfast spot, named in his coffee-scene answer.",
+    "startSeconds": 115.2,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Bar Supernova",
+    "category": "Dying to Try",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://supernovabar.ca/",
+    "comment": "He cannot wait to visit; a wish-list choice, not a visited recommendation.",
+    "startSeconds": 119.5,
+    "experience": "wish_list_not_visited",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Birdman",
+    "category": "Fried Chicken",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://www.birdmanvic.ca/",
+    "comment": "His favourite fried chicken in Victoria.",
+    "startSeconds": 122.6,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Driftwood Brewery",
+    "category": "Local Brewery",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://driftwoodbeer.ca/",
+    "comment": "He says Driftwood has his heart.",
+    "startSeconds": 130,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Phillips Brewing & Malting Co.",
+    "category": "Food Tour",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://phillipsbeer.com/",
+    "comment": "Start his Victoria food tour with a quick beer.",
+    "startSeconds": 139.8,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "MAiiZ",
+    "category": "Food Tour",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://maiiz.ca/",
+    "comment": "He suggests a taco on his Victoria food tour.",
+    "startSeconds": 141.1,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "The Drake Eatery",
+    "category": "Food Tour",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://drakeeatery.com/",
+    "comment": "He recommends it for some of the best local beer.",
+    "startSeconds": 143.1,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Cafe Malabar",
+    "category": "Food Tour",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://cafemalabar.ca/",
+    "comment": "A stop on his ideal Victoria food tour if they can fit it in.",
+    "startSeconds": 145.8,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Bodega",
+    "category": "Food Tour",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://bodegabar.ca/",
+    "comment": "Stop for a sherry and a bite.",
+    "startSeconds": 148,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Citrus & Cane",
+    "category": "Cocktail Bar",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://www.citrusandcane.com/",
+    "comment": "His favourite cocktail bar; he calls it awesome.",
+    "startSeconds": 154.6,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Pizzeria Prima Strada (Cook Street)",
+    "category": "Pizza",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://pizzeriaprimastrada.com/",
+    "comment": "He specifically recommends the Cook Street Village location.",
+    "startSeconds": 157.2,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-brant-porter",
+    "name": "Dough Eyes Pizza",
+    "category": "Pizza",
+    "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "website": "https://dougheyespizza.com/",
+    "comment": "He calls the recently opened pizza spot incredible.",
+    "startSeconds": 158.9,
+    "experience": "recommendation",
+    "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
   }
 ]

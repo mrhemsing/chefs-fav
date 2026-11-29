@@ -1639,6 +1639,27 @@
       "source": "https://www.instagram.com/reel/DgOPGB2sq3I/",
       "episode": "https://www.instagram.com/reel/DgOPGB2sq3I/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-brant-porter",
+      "publishedAt": "2026-11-29",
+      "name": "Brant Porter",
+      "affiliation": "Humboldt Bar · Bar Manager",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/brant-porter.jpg",
+      "facePosition": [
+        72,
+        38
+      ],
+      "location": {
+        "city": "Victoria",
+        "region": "Vancouver Island",
+        "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+        "basis": "Official caption and spoken introduction identify Victoria; filmed at Humboldt Bar."
+      },
+      "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+      "episode": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+      "home": {}
     }
   ],
   "places": [
@@ -1946,6 +1967,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-tara-and-erick",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Dying to Try",
+          "wishList": true,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -1962,6 +1990,14 @@
           "source": "https://www.instagram.com/reel/DfqL7HxMwSO/",
           "type": "summary",
           "reviewMethod": "Transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "barsupernova",
+          "comment": "He cannot wait to visit; a wish-list choice, not a visited recommendation.",
+          "startSeconds": 119.5,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
         }
       ]
     },
@@ -4895,6 +4931,13 @@
           "evidenceType": "publisher_expanded_list"
         },
         {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
           "chefId": "mates-on-crates-feat-curtis-redel",
           "category": "Neighbourhood Favourites (Victoria)",
           "wishList": false,
@@ -4907,7 +4950,16 @@
       "address": "",
       "locationStatus": "Location corroborated by venue or directory listing on 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://maps.apple.com/place?place-id=I25B2AFE4F2748508",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "heyhappycoffee",
+          "comment": "He recommends its breakfast sandwich.",
+          "startSeconds": 112.2,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "prophecy",
@@ -5109,6 +5161,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-andrew-kong",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Cocktail Bar",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -5116,7 +5175,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.citrusandcane.com/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "citruscane",
+          "comment": "His favourite cocktail bar; he calls it awesome.",
+          "startSeconds": 154.6,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "thecourtenayroom",
@@ -18382,6 +18450,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -18396,6 +18471,14 @@
           "comment": "Her go-to coffee is a cortado. Routine also collaborated with Boomtown and Small Gods on the Rutina beer featured earlier in the episode.",
           "startSeconds": 122,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "routinecoffeesupply",
+          "comment": "He calls Routine incredible.",
+          "startSeconds": 111,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
           "type": "summary"
         }
       ]
@@ -18660,6 +18743,325 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "habitcoffee",
+      "name": "Habit Coffee",
+      "website": "https://habitcoffee.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://habitcoffee.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "habitcoffee",
+          "comment": "His regular go-to coffee shop.",
+          "startSeconds": 109.7,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "thebreakfastshop",
+      "name": "The Breakfast Shop",
+      "website": "",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "thebreakfastshop",
+          "comment": "He also likes this recently opened breakfast spot, named in his coffee-scene answer.",
+          "startSeconds": 115.2,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "birdman",
+      "name": "Birdman",
+      "website": "https://www.birdmanvic.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Fried Chicken",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://www.birdmanvic.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "birdman",
+          "comment": "His favourite fried chicken in Victoria.",
+          "startSeconds": 122.6,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "driftwoodbrewery",
+      "name": "Driftwood Brewery",
+      "website": "https://driftwoodbeer.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Local Brewery",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Esquimalt",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://driftwoodbeer.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "driftwoodbrewery",
+          "comment": "He says Driftwood has his heart.",
+          "startSeconds": 130,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "phillipsbrewingmaltingco",
+      "name": "Phillips Brewing & Malting Co.",
+      "website": "https://phillipsbeer.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Food Tour",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://phillipsbeer.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "phillipsbrewingmaltingco",
+          "comment": "Start his Victoria food tour with a quick beer.",
+          "startSeconds": 139.8,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "maiiz",
+      "name": "MAiiZ",
+      "website": "https://maiiz.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Food Tour",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://maiiz.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "maiiz",
+          "comment": "He suggests a taco on his Victoria food tour.",
+          "startSeconds": 141.1,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "thedrakeeatery",
+      "name": "The Drake Eatery",
+      "website": "https://drakeeatery.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Food Tour",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://drakeeatery.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "thedrakeeatery",
+          "comment": "He recommends it for some of the best local beer.",
+          "startSeconds": 143.1,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "cafemalabar",
+      "name": "Cafe Malabar",
+      "website": "https://cafemalabar.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Food Tour",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://cafemalabar.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "cafemalabar",
+          "comment": "A stop on his ideal Victoria food tour if they can fit it in.",
+          "startSeconds": 145.8,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "bodega",
+      "name": "Bodega",
+      "website": "https://bodegabar.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Food Tour",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://bodegabar.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "bodega",
+          "comment": "Stop for a sherry and a bite.",
+          "startSeconds": 148,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "pizzeriaprimastradacookstreet",
+      "name": "Pizzeria Prima Strada (Cook Street)",
+      "website": "https://pizzeriaprimastrada.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Pizza",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://pizzeriaprimastrada.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "pizzeriaprimastradacookstreet",
+          "comment": "He specifically recommends the Cook Street Village location.",
+          "startSeconds": 157.2,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "dougheyespizza",
+      "name": "Dough Eyes Pizza",
+      "website": "https://dougheyespizza.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "category": "Pizza",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred.",
+      "locationSource": "https://dougheyespizza.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-brant-porter",
+          "placeId": "dougheyespizza",
+          "comment": "He calls the recently opened pizza spot incredible.",
+          "startSeconds": 158.9,
+          "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -18714,16 +19116,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 67,
+    "includedEpisodes": 68,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 3,
+    "videoOnlyEpisodes": 4,
     "chefOrCookEpisodeArticles": 24,
-    "recommendationAnswers": 815,
+    "recommendationAnswers": 830,
     "chefOrCookAnswers": 326,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 3,
+    "videosReviewed": 4,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 27
+  "spokenReviewEpisodes": 28
 }

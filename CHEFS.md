@@ -1353,3 +1353,26 @@ Excluded affiliations: Marquis Wine Cellars.
 | Italian | Fiore Famiglia | [Video](https://www.instagram.com/reel/DgOPGB2sq3I/) |
 | Outside of Vancouver | Wayne & Freda | [Video](https://www.instagram.com/reel/DgOPGB2sq3I/) |
 
+## Brant Porter
+
+[Reviewed video](https://www.instagram.com/reel/DgV9e1qMyeH/) · [Episode](https://www.instagram.com/reel/DgV9e1qMyeH/)
+Excluded affiliations: Humboldt Bar, Bartholomew’s Public House, Stone Ground Pizza Company, Brass Monkey.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Coffee | Habit Coffee | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Coffee | Routine Coffee & Supply | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Coffee | Hey Happy Coffee | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Coffee | The Breakfast Shop | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Dying to Try | Bar Supernova | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Fried Chicken | Birdman | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Local Brewery | Driftwood Brewery | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Food Tour | Phillips Brewing & Malting Co. | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Food Tour | MAiiZ | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Food Tour | The Drake Eatery | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Food Tour | Cafe Malabar | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Food Tour | Bodega | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Cocktail Bar | Citrus & Cane | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Pizza | Pizzeria Prima Strada (Cook Street) | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+| Pizza | Dough Eyes Pizza | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
+

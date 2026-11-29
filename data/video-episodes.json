@@ -66,5 +66,30 @@
       38
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-brant-porter",
+    "guest": "Brant Porter",
+    "chefOrCook": false,
+    "affiliationsExcluded": [
+      "Humboldt Bar",
+      "Bartholomew’s Public House",
+      "Stone Ground Pizza Company",
+      "Brass Monkey"
+    ],
+    "displayAffiliation": "Humboldt Bar · Bar Manager",
+    "articleUrl": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "articleDate": "2026-11-29",
+    "videoUrls": [
+      "https://www.instagram.com/reel/DgV9e1qMyeH/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/brant-porter.jpg",
+    "facePosition": [
+      72,
+      38
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

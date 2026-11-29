@@ -818,5 +818,18 @@
       "Marquis Wine Cellars"
     ],
     "reviewBasis": "Official caption and video identify John as owner/operator. Reviewed spoken picks against burned-in captions and venue visuals, with new venue identities checked on official sites. Wine products and his own shop/subscriptions excluded."
+  },
+  "mates-on-crates-feat-brant-porter": {
+    "chefOrCook": false,
+    "includeOwner": false,
+    "includeRequestedGuest": true,
+    "excludeAffiliations": [
+      "Humboldt Bar",
+      "Bartholomew’s Public House",
+      "Stone Ground Pizza Company",
+      "Brass Monkey"
+    ],
+    "reviewBasis": "Matt explicitly requested this episode on Nov29. Guest is a bar manager, not represented as a chef or owner. Official caption, speech and burned-in captions reviewed. Alderaan Hospitality website confirms group affiliations, including Brass Monkey; excluded from outside picks. Hidden-gem answer says only Chinese barbecue in Chinatown with no business name; retained as an unresolved source note rather than guessing a venue.",
+    "affiliationSource": "https://www.alderaanhospitality.com/"
   }
 }

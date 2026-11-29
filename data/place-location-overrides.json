@@ -4529,5 +4529,60 @@
     "address": "105-249 Westminster Avenue West",
     "locationSource": "https://www.wayneandfreda.com/",
     "locationStatus": "Official venue address reviewed 2026-11-26; neighbourhood standardized from street address. No coordinates inferred."
+  },
+  "habitcoffee": {
+    "city": "Victoria",
+    "locationSource": "https://habitcoffee.com/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "thebreakfastshop": {
+    "city": "Victoria",
+    "locationSource": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "birdman": {
+    "city": "Victoria",
+    "locationSource": "https://www.birdmanvic.ca/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "driftwoodbrewery": {
+    "city": "Esquimalt",
+    "locationSource": "https://driftwoodbeer.ca/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "phillipsbrewingmaltingco": {
+    "city": "Victoria",
+    "locationSource": "https://phillipsbeer.com/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "maiiz": {
+    "city": "Victoria",
+    "locationSource": "https://maiiz.ca/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "thedrakeeatery": {
+    "city": "Victoria",
+    "locationSource": "https://drakeeatery.com/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "cafemalabar": {
+    "city": "Victoria",
+    "locationSource": "https://cafemalabar.ca/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "bodega": {
+    "city": "Victoria",
+    "locationSource": "https://bodegabar.ca/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "pizzeriaprimastradacookstreet": {
+    "city": "Victoria",
+    "locationSource": "https://pizzeriaprimastrada.com/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "dougheyespizza": {
+    "city": "Victoria",
+    "locationSource": "https://dougheyespizza.com/",
+    "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
   }
 }
