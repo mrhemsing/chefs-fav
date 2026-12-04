@@ -1376,3 +1376,21 @@ Excluded affiliations: Humboldt Bar, Bartholomew’s Public House, Stone Ground 
 | Pizza | Pizzeria Prima Strada (Cook Street) | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
 | Pizza | Dough Eyes Pizza | [Video](https://www.instagram.com/reel/DgV9e1qMyeH/) |
 
+## Jeremy Hayton
+
+[Reviewed video](https://www.instagram.com/reel/DggQsDxMMn0/) · [Episode](https://www.instagram.com/reel/DggQsDxMMn0/)
+Excluded affiliations: Savio Volpe, Pepino’s Spaghetti House, Caffè La Tana, Elio Volpe.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Neighbourhood Spot | Be Café | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Neighbourhood Spot | Los Cuervos Taqueria & Cantina | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Neighbourhood Spot | Les Faux Bourgeois | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Neighbourhood Spot | Bells & Whistles (Fraser) | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Neighbourhood Spot | Tama Supermarket | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Dying to Try | Nero Tondo | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Out-of-Town Guest | Magari by Oca | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Out-of-Town Guest | Farmer’s Apprentice | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Out-of-Town Guest | Como Taperia | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+| Mexican | La Cervecería Astilleros | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
+

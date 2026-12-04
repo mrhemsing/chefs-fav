@@ -591,5 +591,115 @@
     "startSeconds": 158.9,
     "experience": "recommendation",
     "reviewMethod": "Spoken answer checked against burned-in captions and venue footage. Named BC venue identity checked against official website where available; unnamed Chinatown barbecue not attributed to a specific venue."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Be Café",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "",
+    "comment": "He names the café around the corner and praises the people.",
+    "startSeconds": 112.3,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Los Cuervos Taqueria & Cantina",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.loscuervostaqueria.net/",
+    "comment": "He calls the restaurant next door great neighbours.",
+    "startSeconds": 114.7,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Les Faux Bourgeois",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.lesfauxbourgeois.com/",
+    "comment": "He names FoBo down the street; venue footage identifies Les Faux Bourgeois.",
+    "startSeconds": 116.7,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Bells & Whistles (Fraser)",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.bellsandwhistlesyvr.ca/",
+    "comment": "He sometimes stops here for a pint.",
+    "startSeconds": 118.1,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Tama Supermarket",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.tamasm.ca/",
+    "comment": "He names Tama across the street among his neighbourhood favourites.",
+    "startSeconds": 120.3,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Nero Tondo",
+    "category": "Dying to Try",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://nerotondo.com/",
+    "comment": "He says he has not made it here yet; a wish-list choice, not a visited recommendation.",
+    "startSeconds": 132.3,
+    "experience": "wish_list_not_visited",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Magari by Oca",
+    "category": "Out-of-Town Guest",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.instagram.com/magari_by_oca/",
+    "comment": "One of the places he would send an out-of-town guest.",
+    "startSeconds": 139.4,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Farmer’s Apprentice",
+    "category": "Out-of-Town Guest",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.farmersapprentice.ca/",
+    "comment": "He recommends it to an out-of-town guest.",
+    "startSeconds": 140.8,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "Como Taperia",
+    "category": "Out-of-Town Guest",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://www.comotaperia.com/",
+    "comment": "Another recommendation for an out-of-town guest.",
+    "startSeconds": 141.4,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "name": "La Cervecería Astilleros",
+    "category": "Mexican",
+    "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "website": "https://cerveceria-astilleros.com/",
+    "comment": "His North Vancouver choice for tacos; he notes it is not technically a full-on restaurant.",
+    "startSeconds": 144.5,
+    "experience": "recommendation",
+    "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
   }
 ]

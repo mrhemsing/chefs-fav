@@ -4584,5 +4584,35 @@
     "city": "Victoria",
     "locationSource": "https://dougheyespizza.com/",
     "locationStatus": "BC identity reviewed against episode captions and venue website where accessible. No coordinates inferred."
+  },
+  "becafe": {
+    "city": "Mount Pleasant · Vancouver",
+    "address": "639 East 15th Avenue",
+    "locationSource": "https://mountpleasantbia.weblinkconnect.com/Food-Dining",
+    "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
+  },
+  "bellswhistlesfraser": {
+    "city": "Fraserhood · Vancouver",
+    "address": "3296 Fraser Street",
+    "locationSource": "https://www.bellsandwhistlesyvr.ca/",
+    "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
+  },
+  "tamasupermarket": {
+    "city": "Mount Pleasant · Vancouver",
+    "address": "698 Kingsway",
+    "locationSource": "https://canada-streets.openalfa.com/streets/east-15th-avenue-mount-pleasant-vancouver-greater-vancouver",
+    "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
+  },
+  "farmersapprentice": {
+    "city": "Fairview · Vancouver",
+    "address": "1535 West 6th Avenue",
+    "locationSource": "https://www.straight.com/listings/venues/115941",
+    "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
+  },
+  "lacerveceriaastilleros": {
+    "city": "Lower Lonsdale · North Vancouver",
+    "address": "",
+    "locationSource": "https://cerveceria-astilleros.com/",
+    "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
   }
 }

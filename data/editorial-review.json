@@ -831,5 +831,16 @@
     ],
     "reviewBasis": "Matt explicitly requested this episode on Nov29. Guest is a bar manager, not represented as a chef or owner. Official caption, speech and burned-in captions reviewed. Alderaan Hospitality website confirms group affiliations, including Brass Monkey; excluded from outside picks. Hidden-gem answer says only Chinese barbecue in Chinatown with no business name; retained as an unresolved source note rather than guessing a venue.",
     "affiliationSource": "https://www.alderaanhospitality.com/"
+  },
+  "mates-on-crates-feat-jeremy-hayton": {
+    "chefOrCook": true,
+    "excludeAffiliations": [
+      "Savio Volpe",
+      "Pepino’s Spaghetti House",
+      "Caffè La Tana",
+      "Elio Volpe"
+    ],
+    "reviewBasis": "Official caption identifies Jeremy Hayton, head chef at Savio Volpe. Full episode speech and recommendation captions reviewed. Excluded own-venue food discussion, affiliated Pepino’s spaghetti/meatballs and general Banda Volpi group recommendation. O’thym is explicitly in Montreal, outside BC, and excluded. Nero Tondo is explicitly not yet visited. FoBo refers to Les Faux Bourgeois, confirmed by the named plate in venue footage; Tama is Tama Supermarket, not Como. Farm supplier mention is sourcing context, not a destination recommendation.",
+    "affiliationSource": "https://www.bandavolpi.com/"
   }
 }

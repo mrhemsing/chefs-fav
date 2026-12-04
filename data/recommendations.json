@@ -19078,5 +19078,240 @@
     "locationEvidence": "BC venue identity checked against video caption and restaurant context",
     "comment": "He calls the recently opened pizza spot incredible.",
     "startSeconds": 158.9
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Be Café",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He names the café around the corner and praises the people.",
+    "startSeconds": 112.3
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Los Cuervos Taqueria & Cantina",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Los Cuervos Taqueria & Cantina",
+        "url": "https://www.loscuervostaqueria.net/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He calls the restaurant next door great neighbours.",
+    "startSeconds": 114.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Les Faux Bourgeois",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Les Faux Bourgeois",
+        "url": "https://www.lesfauxbourgeois.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He names FoBo down the street; venue footage identifies Les Faux Bourgeois.",
+    "startSeconds": 116.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Bells & Whistles (Fraser)",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Bells & Whistles (Fraser)",
+        "url": "https://www.bellsandwhistlesyvr.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He sometimes stops here for a pint.",
+    "startSeconds": 118.1
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Tama Supermarket",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Tama Supermarket",
+        "url": "https://www.tamasm.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He names Tama across the street among his neighbourhood favourites.",
+    "startSeconds": 120.3
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Dying to Try",
+    "recommendation": "Nero Tondo",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "wish_list_not_visited",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Nero Tondo",
+        "url": "https://nerotondo.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He says he has not made it here yet; a wish-list choice, not a visited recommendation.",
+    "startSeconds": 132.3
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Out-of-Town Guest",
+    "recommendation": "Magari by Oca",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Magari by Oca",
+        "url": "https://www.instagram.com/magari_by_oca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "One of the places he would send an out-of-town guest.",
+    "startSeconds": 139.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Out-of-Town Guest",
+    "recommendation": "Farmer’s Apprentice",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Farmer’s Apprentice",
+        "url": "https://www.farmersapprentice.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He recommends it to an out-of-town guest.",
+    "startSeconds": 140.8
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Out-of-Town Guest",
+    "recommendation": "Como Taperia",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Como Taperia",
+        "url": "https://www.comotaperia.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Another recommendation for an out-of-town guest.",
+    "startSeconds": 141.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "episodeGuest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "category": "Mexican",
+    "recommendation": "La Cervecería Astilleros",
+    "sourceUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "videoUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "La Cervecería Astilleros",
+        "url": "https://cerveceria-astilleros.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His North Vancouver choice for tacos; he notes it is not technically a full-on restaurant.",
+    "startSeconds": 144.5
   }
 ]

@@ -91,5 +91,30 @@
       38
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-jeremy-hayton",
+    "guest": "Jeremy Hayton",
+    "chefOrCook": true,
+    "affiliationsExcluded": [
+      "Savio Volpe",
+      "Pepino’s Spaghetti House",
+      "Caffè La Tana",
+      "Elio Volpe"
+    ],
+    "displayAffiliation": "Savio Volpe · Head Chef",
+    "articleUrl": "https://www.instagram.com/reel/DggQsDxMMn0/",
+    "articleDate": "2026-12-03",
+    "videoUrls": [
+      "https://www.instagram.com/reel/DggQsDxMMn0/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/jeremy-hayton.jpg",
+    "facePosition": [
+      72,
+      38
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

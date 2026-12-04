@@ -1660,6 +1660,28 @@
       "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
       "episode": "https://www.instagram.com/reel/DgV9e1qMyeH/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-jeremy-hayton",
+      "publishedAt": "2026-12-03",
+      "name": "Jeremy Hayton",
+      "affiliation": "Savio Volpe · Head Chef",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/jeremy-hayton.jpg",
+      "facePosition": [
+        72,
+        38
+      ],
+      "location": {
+        "city": "Vancouver",
+        "neighbourhood": "Fraserhood",
+        "region": "Mainland",
+        "source": "https://scoutmagazine.ca/banda-volpi-reveals-jeremy-hayton-as-new-head-chef-of-osteria-savio-volpe/",
+        "basis": "Savio Volpe interview location; Scout identifies 615 Kingsway in Fraserhood."
+      },
+      "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+      "episode": "https://www.instagram.com/reel/DggQsDxMMn0/",
+      "home": {}
     }
   ],
   "places": [
@@ -7953,6 +7975,13 @@
           "evidenceType": "publisher_expanded_list"
         },
         {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Out-of-Town Guest",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
           "chefId": "mates-on-crates-feat-sandra-bruzzese-xezlc",
           "category": "Dying to Try",
           "wishList": true,
@@ -7965,7 +7994,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.comotaperia.com/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "comotaperia",
+          "comment": "Another recommendation for an out-of-town guest.",
+          "startSeconds": 141.4,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "gastown",
@@ -9403,6 +9441,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-abbie-gluvic",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -9425,6 +9470,14 @@
           "source": "https://www.instagram.com/reel/Dc18WnIBJFk/",
           "type": "summary",
           "reviewMethod": "Spoken transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "loscuervostaqueriacantina",
+          "comment": "He calls the restaurant next door great neighbours.",
+          "startSeconds": 114.7,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
         }
       ]
     },
@@ -9904,6 +9957,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-brad-miller",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -9926,6 +9986,14 @@
           "source": "https://www.instagram.com/reel/DchV6Hxzaqw/",
           "type": "summary",
           "reviewMethod": "Spoken transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "lesfauxbourgeois",
+          "comment": "He names FoBo down the street; venue footage identifies Les Faux Bourgeois.",
+          "startSeconds": 116.7,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
         }
       ]
     },
@@ -11078,6 +11146,13 @@
           "wishList": true,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-tannis-ling",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Dying to Try",
+          "wishList": true,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -11094,6 +11169,14 @@
           "source": "https://www.instagram.com/reel/DU9XZugCXgq/",
           "type": "summary",
           "reviewMethod": "Full spoken transcript read; named venues cross-checked against official expanded list."
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "nerotondo",
+          "comment": "He says he has not made it here yet; a wish-list choice, not a visited recommendation.",
+          "startSeconds": 132.3,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
         }
       ]
     },
@@ -11223,6 +11306,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-71-feat-rachel-lee",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Out-of-Town Guest",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -11236,7 +11326,16 @@
       "matchedName": "Magari by Oca",
       "coordinateSource": "https://www.openstreetmap.org/node/1934826018",
       "neighbourhoodSource": "https://opendata.vancouver.ca/explore/dataset/local-area-boundary/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "magaribyoca",
+          "comment": "One of the places he would send an out-of-town guest.",
+          "startSeconds": 139.4,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "lemarchestgeorge",
@@ -19062,6 +19161,151 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "becafe",
+      "name": "Be Café",
+      "website": "",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Mount Pleasant · Vancouver",
+      "address": "639 East 15th Avenue",
+      "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred.",
+      "locationSource": "https://mountpleasantbia.weblinkconnect.com/Food-Dining",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "becafe",
+          "comment": "He names the café around the corner and praises the people.",
+          "startSeconds": 112.3,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "bellswhistlesfraser",
+      "name": "Bells & Whistles (Fraser)",
+      "website": "https://www.bellsandwhistlesyvr.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Fraserhood · Vancouver",
+      "address": "3296 Fraser Street",
+      "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred.",
+      "locationSource": "https://www.bellsandwhistlesyvr.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "bellswhistlesfraser",
+          "comment": "He sometimes stops here for a pint.",
+          "startSeconds": 118.1,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "tamasupermarket",
+      "name": "Tama Supermarket",
+      "website": "https://www.tamasm.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Mount Pleasant · Vancouver",
+      "address": "698 Kingsway",
+      "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred.",
+      "locationSource": "https://canada-streets.openalfa.com/streets/east-15th-avenue-mount-pleasant-vancouver-greater-vancouver",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "tamasupermarket",
+          "comment": "He names Tama across the street among his neighbourhood favourites.",
+          "startSeconds": 120.3,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "farmersapprentice",
+      "name": "Farmer’s Apprentice",
+      "website": "https://www.farmersapprentice.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Out-of-Town Guest",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Fairview · Vancouver",
+      "address": "1535 West 6th Avenue",
+      "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred.",
+      "locationSource": "https://www.straight.com/listings/venues/115941",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "farmersapprentice",
+          "comment": "He recommends it to an out-of-town guest.",
+          "startSeconds": 140.8,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "lacerveceriaastilleros",
+      "name": "La Cervecería Astilleros",
+      "website": "https://cerveceria-astilleros.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "category": "Mexican",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Lower Lonsdale · North Vancouver",
+      "address": "",
+      "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred.",
+      "locationSource": "https://cerveceria-astilleros.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-jeremy-hayton",
+          "placeId": "lacerveceriaastilleros",
+          "comment": "His North Vancouver choice for tacos; he notes it is not technically a full-on restaurant.",
+          "startSeconds": 144.5,
+          "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -19116,16 +19360,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 68,
+    "includedEpisodes": 69,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 4,
-    "chefOrCookEpisodeArticles": 24,
-    "recommendationAnswers": 830,
-    "chefOrCookAnswers": 326,
+    "videoOnlyEpisodes": 5,
+    "chefOrCookEpisodeArticles": 25,
+    "recommendationAnswers": 840,
+    "chefOrCookAnswers": 336,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 4,
+    "videosReviewed": 5,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 28
+  "spokenReviewEpisodes": 29
 }
