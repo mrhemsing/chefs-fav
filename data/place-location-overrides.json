@@ -4614,5 +4614,47 @@
     "address": "",
     "locationSource": "https://cerveceria-astilleros.com/",
     "locationStatus": "Named business and locality reviewed against source and episode context; no coordinates inferred."
+  },
+  "garricksheadpub": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://garrickshead.com/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "darcyspubdowntown": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://www.darcyspub.ca/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "thelocal": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://thelocalvictoria.com/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "saintcecilia": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://www.saint-cecilia.ca/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "partparcel": {
+    "city": "Quadra Village · Victoria",
+    "address": "",
+    "locationSource": "https://www.partandparcel.ca/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "standardpizza": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://www.standardpizza.ca/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "nowherearestaurant": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
   }
 }

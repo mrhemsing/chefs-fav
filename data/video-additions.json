@@ -701,5 +701,126 @@
     "startSeconds": 144.5,
     "experience": "recommendation",
     "reviewMethod": "Speech reviewed with burned-in captions and venue footage; named-entity corrections recorded in editorial review. Paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Garrick's Head Pub",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://garrickshead.com/",
+    "comment": "His after-work hangout beside Wind Cries Mary.",
+    "startSeconds": 86.7,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Darcy's Pub Downtown",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.darcyspub.ca/",
+    "comment": "He recommends the nearby pub among places with open patios for enjoying the harbour.",
+    "startSeconds": 90.8,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "The Local",
+    "category": "Neighbourhood Spot",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://thelocalvictoria.com/",
+    "comment": "He names it alongside Darcy’s for an open patio and harbour views.",
+    "startSeconds": 92.5,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Saint Cecilia",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.saint-cecilia.ca/",
+    "comment": "His coffee stop after leaving the parking lot on the way to work.",
+    "startSeconds": 139.5,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Part & Parcel",
+    "category": "Brunch",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.partandparcel.ca/",
+    "comment": "His favourite brunch choice.",
+    "startSeconds": 144.2,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Standard Pizza",
+    "category": "Pizza",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.standardpizza.ca/",
+    "comment": "His favourite pizza choice, which he praises enthusiastically.",
+    "startSeconds": 150.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Hank's *A Restaurant",
+    "category": "Dying to Try",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "http://hanksarestaurant.com/",
+    "comment": "One of the restaurants on his list to try; not a claim of having visited.",
+    "startSeconds": 153.9,
+    "experience": "wish_list_not_visited",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Nowhere *A Restaurant",
+    "category": "Dying to Try",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "",
+    "comment": "Named alongside Hanks as a restaurant he wants to try. The episode name is retained; its former website now redirects to the new project Unicorn Sparkles.",
+    "startSeconds": 154.4,
+    "experience": "wish_list_not_visited",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Citrus & Cane",
+    "category": "Cocktail Bar",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.citrusandcane.com/",
+    "comment": "Tied with Humboldt for his favourite cocktail bar.",
+    "startSeconds": 158.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Humboldt",
+    "category": "Cocktail Bar",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "https://www.humboldtbar.com/",
+    "comment": "Tied with Citrus & Cane for his favourite cocktail bar.",
+    "startSeconds": 159.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "name": "Tourist Wine Bar",
+    "category": "Hidden Gem",
+    "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "website": "http://www.touristwinebar.com/",
+    "comment": "His hidden-gem choice; he says it is a little further out of town and praises it.",
+    "startSeconds": 162.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
   }
 ]

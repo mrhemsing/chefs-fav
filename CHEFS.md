@@ -1394,3 +1394,22 @@ Excluded affiliations: Savio Volpe, Pepino’s Spaghetti House, Caffè La Tana, 
 | Out-of-Town Guest | Como Taperia | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
 | Mexican | La Cervecería Astilleros | [Video](https://www.instagram.com/reel/DggQsDxMMn0/) |
 
+## Dave Bulters
+
+[Reviewed video](https://www.instagram.com/reel/Dgqjyg6htUC/) · [Episode](https://www.instagram.com/reel/Dgqjyg6htUC/)
+Excluded affiliations: Wind Cries Mary, Rudi, Birdman.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Neighbourhood Spot | Garrick's Head Pub | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Neighbourhood Spot | Darcy's Pub Downtown | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Neighbourhood Spot | The Local | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Coffee | Saint Cecilia | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Brunch | Part & Parcel | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Pizza | Standard Pizza | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Dying to Try | Hank's *A Restaurant | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Dying to Try | Nowhere *A Restaurant | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Cocktail Bar | Citrus & Cane | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Cocktail Bar | Humboldt | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+| Hidden Gem | Tourist Wine Bar | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
+

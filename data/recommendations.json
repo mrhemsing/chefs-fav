@@ -19313,5 +19313,264 @@
     "locationEvidence": "BC venue identity checked against video caption and restaurant context",
     "comment": "His North Vancouver choice for tacos; he notes it is not technically a full-on restaurant.",
     "startSeconds": 144.5
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Garrick's Head Pub",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Garrick's Head Pub",
+        "url": "https://garrickshead.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His after-work hangout beside Wind Cries Mary.",
+    "startSeconds": 86.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot",
+    "recommendation": "Darcy's Pub Downtown",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Darcy's Pub Downtown",
+        "url": "https://www.darcyspub.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He recommends the nearby pub among places with open patios for enjoying the harbour.",
+    "startSeconds": 90.8
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot",
+    "recommendation": "The Local",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "The Local",
+        "url": "https://thelocalvictoria.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "He names it alongside Darcy’s for an open patio and harbour views.",
+    "startSeconds": 92.5
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Coffee",
+    "recommendation": "Saint Cecilia",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Saint Cecilia",
+        "url": "https://www.saint-cecilia.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His coffee stop after leaving the parking lot on the way to work.",
+    "startSeconds": 139.5
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Brunch",
+    "recommendation": "Part & Parcel",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Part & Parcel",
+        "url": "https://www.partandparcel.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His favourite brunch choice.",
+    "startSeconds": 144.2
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Pizza",
+    "recommendation": "Standard Pizza",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Standard Pizza",
+        "url": "https://www.standardpizza.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His favourite pizza choice, which he praises enthusiastically.",
+    "startSeconds": 150.6
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Dying to Try",
+    "recommendation": "Hank's *A Restaurant",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "wish_list_not_visited",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Hank's *A Restaurant",
+        "url": "http://hanksarestaurant.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "One of the restaurants on his list to try; not a claim of having visited.",
+    "startSeconds": 153.9
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Dying to Try",
+    "recommendation": "Nowhere *A Restaurant",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "wish_list_not_visited",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Named alongside Hanks as a restaurant he wants to try. The episode name is retained; its former website now redirects to the new project Unicorn Sparkles.",
+    "startSeconds": 154.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Cocktail Bar",
+    "recommendation": "Citrus & Cane",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Citrus & Cane",
+        "url": "https://www.citrusandcane.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Tied with Humboldt for his favourite cocktail bar.",
+    "startSeconds": 158.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Cocktail Bar",
+    "recommendation": "Humboldt",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Humboldt",
+        "url": "https://www.humboldtbar.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Tied with Citrus & Cane for his favourite cocktail bar.",
+    "startSeconds": 159.6
+  },
+  {
+    "episodeId": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "episodeGuest": "Dave Bulters",
+    "chefOrCook": false,
+    "category": "Hidden Gem",
+    "recommendation": "Tourist Wine Bar",
+    "sourceUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "videoUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Tourist Wine Bar",
+        "url": "http://www.touristwinebar.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His hidden-gem choice; he says it is a little further out of town and praises it.",
+    "startSeconds": 162.4
   }
 ]

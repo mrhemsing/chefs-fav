@@ -116,5 +116,29 @@
       38
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-dave-bulters",
+    "guest": "Dave Bulters",
+    "chefOrCook": false,
+    "affiliationsExcluded": [
+      "Wind Cries Mary",
+      "Rudi",
+      "Birdman"
+    ],
+    "displayAffiliation": "Cottage Hospitality · Beverage Director",
+    "articleUrl": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+    "articleDate": "2026-12-07",
+    "videoUrls": [
+      "https://www.instagram.com/reel/Dgqjyg6htUC/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/dave-bulters.jpg",
+    "facePosition": [
+      72,
+      38
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

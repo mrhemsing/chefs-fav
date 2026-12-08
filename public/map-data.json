@@ -1682,6 +1682,28 @@
       "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
       "episode": "https://www.instagram.com/reel/DggQsDxMMn0/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-dave-bulters",
+      "publishedAt": "2026-12-07",
+      "name": "Dave Bulters",
+      "affiliation": "Cottage Hospitality · Beverage Director",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/dave-bulters.jpg",
+      "facePosition": [
+        72,
+        38
+      ],
+      "location": {
+        "city": "Victoria",
+        "neighbourhood": "Downtown",
+        "region": "Vancouver Island",
+        "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+        "basis": "At 82 seconds the interviewer identifies Bastion Square in downtown Victoria, outside Wind Cries Mary."
+      },
+      "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+      "episode": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+      "home": {}
     }
   ],
   "places": [
@@ -5190,6 +5212,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Cocktail Bar",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -5204,6 +5233,14 @@
           "comment": "His favourite cocktail bar; he calls it awesome.",
           "startSeconds": 154.6,
           "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "citruscane",
+          "comment": "Tied with Humboldt for his favourite cocktail bar.",
+          "startSeconds": 158.4,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
           "type": "summary"
         }
       ]
@@ -11004,6 +11041,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-andrew-kong",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Cocktail Bar",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -11011,7 +11055,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.humboldtbar.com/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "humboldt",
+          "comment": "Tied with Citrus & Cane for his favourite cocktail bar.",
+          "startSeconds": 159.6,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "bigbadjohns",
@@ -15575,6 +15628,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-johnny-wells",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Dying to Try",
+          "wishList": true,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -15582,7 +15642,16 @@
       "address": "",
       "locationStatus": "Location corroborated by venue or directory listing on 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.tripadvisor.ca/Restaurant_Review-g154945-d5520438-Reviews-Hanks_A_Restaurant-Victoria_Victoria_Capital_Regional_District_Vancouver_Island_B.html",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "hanksarestaurant",
+          "comment": "One of the restaurants on his list to try; not a claim of having visited.",
+          "startSeconds": 153.9,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "hellonori",
@@ -17927,6 +17996,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Hidden Gem",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -17941,6 +18017,14 @@
           "comment": "Her last dinner here was the meal that blew her away.",
           "startSeconds": 130,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "touristwinebar",
+          "comment": "His hidden-gem choice; he says it is a little further out of town and praises it.",
+          "startSeconds": 162.4,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
           "type": "summary"
         }
       ]
@@ -19306,6 +19390,209 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "garricksheadpub",
+      "name": "Garrick's Head Pub",
+      "website": "https://garrickshead.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://garrickshead.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "garricksheadpub",
+          "comment": "His after-work hangout beside Wind Cries Mary.",
+          "startSeconds": 86.7,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "darcyspubdowntown",
+      "name": "Darcy's Pub Downtown",
+      "website": "https://www.darcyspub.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://www.darcyspub.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "darcyspubdowntown",
+          "comment": "He recommends the nearby pub among places with open patios for enjoying the harbour.",
+          "startSeconds": 90.8,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "thelocal",
+      "name": "The Local",
+      "website": "https://thelocalvictoria.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Neighbourhood Spot",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://thelocalvictoria.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "thelocal",
+          "comment": "He names it alongside Darcy’s for an open patio and harbour views.",
+          "startSeconds": 92.5,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "saintcecilia",
+      "name": "Saint Cecilia",
+      "website": "https://www.saint-cecilia.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://www.saint-cecilia.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "saintcecilia",
+          "comment": "His coffee stop after leaving the parking lot on the way to work.",
+          "startSeconds": 139.5,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "partparcel",
+      "name": "Part & Parcel",
+      "website": "https://www.partandparcel.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Brunch",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Quadra Village · Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://www.partandparcel.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "partparcel",
+          "comment": "His favourite brunch choice.",
+          "startSeconds": 144.2,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "standardpizza",
+      "name": "Standard Pizza",
+      "website": "https://www.standardpizza.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Pizza",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://www.standardpizza.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "standardpizza",
+          "comment": "His favourite pizza choice, which he praises enthusiastically.",
+          "startSeconds": 150.6,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "nowherearestaurant",
+      "name": "Nowhere *A Restaurant",
+      "website": "",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "category": "Dying to Try",
+          "wishList": true,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred.",
+      "locationSource": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-dave-bulters",
+          "placeId": "nowherearestaurant",
+          "comment": "Named alongside Hanks as a restaurant he wants to try. The episode name is retained; its former website now redirects to the new project Unicorn Sparkles.",
+          "startSeconds": 154.4,
+          "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -19360,16 +19647,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 69,
+    "includedEpisodes": 70,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 5,
+    "videoOnlyEpisodes": 6,
     "chefOrCookEpisodeArticles": 25,
-    "recommendationAnswers": 840,
+    "recommendationAnswers": 851,
     "chefOrCookAnswers": 336,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 5,
+    "videosReviewed": 6,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 29
+  "spokenReviewEpisodes": 30
 }

@@ -842,5 +842,16 @@
     ],
     "reviewBasis": "Official caption identifies Jeremy Hayton, head chef at Savio Volpe. Full episode speech and recommendation captions reviewed. Excluded own-venue food discussion, affiliated Pepino’s spaghetti/meatballs and general Banda Volpi group recommendation. O’thym is explicitly in Montreal, outside BC, and excluded. Nero Tondo is explicitly not yet visited. FoBo refers to Les Faux Bourgeois, confirmed by the named plate in venue footage; Tama is Tama Supermarket, not Como. Farm supplier mention is sourcing context, not a destination recommendation.",
     "affiliationSource": "https://www.bandavolpi.com/"
+  },
+  "mates-on-crates-feat-dave-bulters": {
+    "chefOrCook": false,
+    "includeRequestedGuest": true,
+    "excludeAffiliations": [
+      "Wind Cries Mary",
+      "Rudi",
+      "Birdman"
+    ],
+    "reviewBasis": "Explicitly requested beverage-director episode; no chef/owner claim. Official reel caption identifies Dave Bulters of Cottage Hospitality. Full speech transcript and burned-in recommendation captions reviewed. Current affiliated Wind Cries Mary, Rudi and Birdman excluded; past workplaces mentioned only as career history are not recommendations. Hanks and Nowhere are wish-list answers, not visited endorsements. Nowhere retains its episode name; its old website redirects to successor Unicorn Sparkles, not treated as the same recommendation. All public comments are paraphrased summaries.",
+    "affiliationSource": "https://www.instagram.com/reel/Dgqjyg6htUC/"
   }
 }
