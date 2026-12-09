@@ -6,3 +6,5 @@
 - Reconcile videos without a corresponding official write-up. Search-indexed leads include [Joël Watanabe](https://www.instagram.com/reel/DPCo1j9lCTf/) and [Adam Middleton](https://www.instagram.com/reel/DKiCDgpRyi1/); neither has been watched or extracted here.
 - Review culinary-role classifications among owners before expanding the chef subset. All 99 discovered write-ups remain in the article inventory.
 - Investigate alternative public video archives if Instagram remains inaccessible. No complete series total is established.
+
+- **Dec 8 recent-episode check complete:** all 14 reels since Nov 17 reconciled; Michelle Ardiel added with seven picks. Neil MacLean / Hux Bistro is Halifax, outside BC scope. Remaining older-archive work above is unchanged. Audit: `data/recent-episode-review-2026-12-08.json`.

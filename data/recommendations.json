@@ -19572,5 +19572,173 @@
     "locationEvidence": "BC venue identity checked against video caption and restaurant context",
     "comment": "His hidden-gem choice; he says it is a little further out of town and praises it.",
     "startSeconds": 162.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Coffee",
+    "recommendation": "Caffe Fantastico",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Caffe Fantastico",
+        "url": "https://caffefantastico.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her favourite coffee shop; she does not specify a branch.",
+    "startSeconds": 117.5
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Brunch",
+    "recommendation": "Volta",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Volta",
+        "url": "https://voltavictoria.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her somewhat secret brunch pick, praised for Spanish-style breakfasts and brunches.",
+    "startSeconds": 126.1
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Last Meal That Blew You Away",
+    "recommendation": "The Tapa Bar",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "The Tapa Bar",
+        "url": "https://tapabar.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "She recently returned after several years and had a lovely meal.",
+    "startSeconds": 134.0
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Sushi",
+    "recommendation": "Brentwood Bay Resort",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Brentwood Bay Resort",
+        "url": "https://brentwoodbayresort.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "She praises the sushi at this neighbour of Sea Cider on the Saanich Peninsula.",
+    "startSeconds": 139.8
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Sushi",
+    "recommendation": "Takenaka",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Takenaka",
+        "url": "https://takenaka.popmenu.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "She also recommends this East Vancouver spot, calling it excellent.",
+    "startSeconds": 143.1
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Wine Bar",
+    "recommendation": "Bodega",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Bodega",
+        "url": "https://bodegabar.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her favourite wine-bar answer; she jokes that she spends far too much money here.",
+    "startSeconds": 149.8
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "episodeGuest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "category": "Cocktail Bar",
+    "recommendation": "Humboldt",
+    "sourceUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "videoUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Humboldt",
+        "url": "https://www.humboldtbar.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "She singles it out for doing interesting things with cocktails.",
+    "startSeconds": 154.6
   }
 ]

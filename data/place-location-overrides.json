@@ -4656,5 +4656,29 @@
     "address": "",
     "locationSource": "https://www.instagram.com/reel/Dgqjyg6htUC/",
     "locationStatus": "Victoria venue identified from episode context and official business source where available. No coordinates inferred."
+  },
+  "caffefantastico": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://caffefantastico.com/",
+    "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico."
+  },
+  "thetapabar": {
+    "city": "Victoria",
+    "address": "",
+    "locationSource": "https://tapabar.ca/",
+    "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico."
+  },
+  "brentwoodbayresort": {
+    "city": "Brentwood Bay",
+    "address": "",
+    "locationSource": "https://brentwoodbayresort.com/",
+    "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico."
+  },
+  "takenaka": {
+    "city": "East Vancouver",
+    "address": "",
+    "locationSource": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico."
   }
 }

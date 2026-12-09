@@ -1413,3 +1413,18 @@ Excluded affiliations: Wind Cries Mary, Rudi, Birdman.
 | Cocktail Bar | Humboldt | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
 | Hidden Gem | Tourist Wine Bar | [Video](https://www.instagram.com/reel/Dgqjyg6htUC/) |
 
+## Michelle Ardiel
+
+[Reviewed video](https://www.instagram.com/reel/DgtJUpTszSU/) · [Episode](https://www.instagram.com/reel/DgtJUpTszSU/)
+Excluded affiliations: Sea Cider Farm & Ciderhouse, Sea Cider.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Coffee | Caffe Fantastico | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Brunch | Volta | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Last Meal That Blew You Away | The Tapa Bar | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Sushi | Brentwood Bay Resort | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Sushi | Takenaka | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Wine Bar | Bodega | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+| Cocktail Bar | Humboldt | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
+

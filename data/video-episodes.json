@@ -140,5 +140,28 @@
       38
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-michelle-ardiel",
+    "guest": "Michelle Ardiel",
+    "chefOrCook": false,
+    "affiliationsExcluded": [
+      "Sea Cider Farm & Ciderhouse",
+      "Sea Cider"
+    ],
+    "displayAffiliation": "Sea Cider · Assistant GM & Marketing Director",
+    "articleUrl": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "articleDate": "2026-12-08",
+    "videoUrls": [
+      "https://www.instagram.com/reel/DgtJUpTszSU/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/michelle-ardiel.jpg",
+    "facePosition": [
+      72,
+      38
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

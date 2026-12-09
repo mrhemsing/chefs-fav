@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-12-09",
+  "source": "https://www.instagram.com/chefs.favourite/reels/",
+  "scope": "All 14 visible recent reels after the November 17 archive inventory, through December 8. Profile scrolled to overlap Dfx6UpVsXxV (November 15). Caption classification, not an exhaustive review of the older archive.",
+  "counts": {
+    "postsChecked": 14,
+    "addedEpisodes": 1,
+    "alreadyPublishedEpisodes": 6,
+    "outsideBC": 1,
+    "nonSeries": 6
+  },
+  "posts": [
+    {
+      "id": "DgtJUpTszSU",
+      "url": "https://www.instagram.com/reel/DgtJUpTszSU/",
+      "publishedDate": "20261208",
+      "classification": "added_this_review",
+      "guest": "Michelle Ardiel"
+    },
+    {
+      "id": "Dgqjyg6htUC",
+      "url": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+      "publishedDate": "20261207",
+      "classification": "already_published",
+      "guest": "Dave Bulters"
+    },
+    {
+      "id": "DggQsDxMMn0",
+      "url": "https://www.instagram.com/reel/DggQsDxMMn0/",
+      "publishedDate": "20261203",
+      "classification": "already_published",
+      "guest": "Jeremy Hayton"
+    },
+    {
+      "id": "DgfgoX2xrxU",
+      "url": "https://www.instagram.com/reel/DgfgoX2xrxU/",
+      "publishedDate": "20261203",
+      "classification": "non_series_post",
+      "guest": null
+    },
+    {
+      "id": "DgbHBiVMwQz",
+      "url": "https://www.instagram.com/reel/DgbHBiVMwQz/",
+      "publishedDate": "20261201",
+      "classification": "outside_bc_halifax_episode",
+      "guest": "Neil MacLean"
+    },
+    {
+      "id": "DgYbTxcSn4L",
+      "url": "https://www.instagram.com/reel/DgYbTxcSn4L/",
+      "publishedDate": "20261130",
+      "classification": "non_series_post",
+      "guest": null
+    },
+    {
+      "id": "DgV9e1qMyeH",
+      "url": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+      "publishedDate": "20261129",
+      "classification": "already_published",
+      "guest": "Brant Porter"
+    },
+    {
+      "id": "DgSopBvs2vA",
+      "url": "https://www.instagram.com/reel/DgSopBvs2vA/",
+      "publishedDate": "20261128",
+      "classification": "non_series_post",
+      "guest": null
+    },
+    {
+      "id": "DgOPGB2sq3I",
+      "url": "https://www.instagram.com/reel/DgOPGB2sq3I/",
+      "publishedDate": "20261126",
+      "classification": "already_published",
+      "guest": "John Clerides"
+    },
+    {
+      "id": "DgHbcP0ie5V",
+      "url": "https://www.instagram.com/reel/DgHbcP0ie5V/",
+      "publishedDate": "20261124",
+      "classification": "non_series_post",
+      "guest": null
+    },
+    {
+      "id": "DgGgsWFSF91",
+      "url": "https://www.instagram.com/reel/DgGgsWFSF91/",
+      "publishedDate": "20261123",
+      "classification": "non_series_post",
+      "guest": null
+    },
+    {
+      "id": "DgD75o4MPlS",
+      "url": "https://www.instagram.com/reel/DgD75o4MPlS/",
+      "publishedDate": "20261122",
+      "classification": "already_published",
+      "guest": "Andrea Alridge"
+    },
+    {
+      "id": "Df8NiHwsJnJ",
+      "url": "https://www.instagram.com/reel/Df8NiHwsJnJ/",
+      "publishedDate": "20261119",
+      "classification": "already_published",
+      "guest": "Dex James"
+    },
+    {
+      "id": "Df5ovIsMLIW",
+      "url": "https://www.instagram.com/reel/Df5ovIsMLIW/",
+      "publishedDate": "20261118",
+      "classification": "non_series_post",
+      "guest": null
+    }
+  ]
+}

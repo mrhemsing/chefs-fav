@@ -822,5 +822,82 @@
     "startSeconds": 162.4,
     "experience": "recommendation",
     "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Caffe Fantastico",
+    "category": "Coffee",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://caffefantastico.com/",
+    "comment": "Her favourite coffee shop; she does not specify a branch.",
+    "startSeconds": 117.5,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Volta",
+    "category": "Brunch",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://voltavictoria.com/",
+    "comment": "Her somewhat secret brunch pick, praised for Spanish-style breakfasts and brunches.",
+    "startSeconds": 126.1,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "The Tapa Bar",
+    "category": "Last Meal That Blew You Away",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://tapabar.ca/",
+    "comment": "She recently returned after several years and had a lovely meal.",
+    "startSeconds": 134.0,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Brentwood Bay Resort",
+    "category": "Sushi",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://brentwoodbayresort.com/",
+    "comment": "She praises the sushi at this neighbour of Sea Cider on the Saanich Peninsula.",
+    "startSeconds": 139.8,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Takenaka",
+    "category": "Sushi",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://takenaka.popmenu.com/",
+    "comment": "She also recommends this East Vancouver spot, calling it excellent.",
+    "startSeconds": 143.1,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Bodega",
+    "category": "Wine Bar",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://bodegabar.ca/",
+    "comment": "Her favourite wine-bar answer; she jokes that she spends far too much money here.",
+    "startSeconds": 149.8,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-michelle-ardiel",
+    "name": "Humboldt",
+    "category": "Cocktail Bar",
+    "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+    "website": "https://www.humboldtbar.com/",
+    "comment": "She singles it out for doing interesting things with cocktails.",
+    "startSeconds": 154.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
   }
 ]

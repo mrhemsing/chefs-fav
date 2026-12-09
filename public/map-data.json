@@ -1704,6 +1704,28 @@
       "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
       "episode": "https://www.instagram.com/reel/Dgqjyg6htUC/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-michelle-ardiel",
+      "publishedAt": "2026-12-08",
+      "name": "Michelle Ardiel",
+      "affiliation": "Sea Cider · Assistant GM & Marketing Director",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/michelle-ardiel.jpg",
+      "facePosition": [
+        72,
+        38
+      ],
+      "location": {
+        "city": "Victoria",
+        "neighbourhood": "",
+        "region": "Vancouver Island",
+        "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+        "basis": "Publisher caption and opening identify Victoria. Exact interview neighbourhood unverified; Sea Cider workplace on Saanich Peninsula is not assumed to be filming location."
+      },
+      "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+      "episode": "https://www.instagram.com/reel/DgtJUpTszSU/",
+      "home": {}
     }
   ],
   "places": [
@@ -11048,6 +11070,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Cocktail Bar",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -11062,6 +11091,14 @@
           "comment": "Tied with Citrus & Cane for his favourite cocktail bar.",
           "startSeconds": 159.6,
           "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "humboldt",
+          "comment": "She singles it out for doing interesting things with cocktails.",
+          "startSeconds": 154.6,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
           "type": "summary"
         }
       ]
@@ -18677,6 +18714,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Brunch",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -18691,6 +18735,14 @@
           "comment": "She likes the Spanish influence and atmosphere.",
           "startSeconds": 125,
           "source": "https://www.instagram.com/reel/DgD75o4MPlS/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "volta",
+          "comment": "Her somewhat secret brunch pick, praised for Spanish-style breakfasts and brunches.",
+          "startSeconds": 126.1,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
           "type": "summary"
         }
       ]
@@ -19170,6 +19222,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Wine Bar",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -19184,6 +19243,14 @@
           "comment": "Stop for a sherry and a bite.",
           "startSeconds": 148,
           "source": "https://www.instagram.com/reel/DgV9e1qMyeH/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "bodega",
+          "comment": "Her favourite wine-bar answer; she jokes that she spends far too much money here.",
+          "startSeconds": 149.8,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
           "type": "summary"
         }
       ]
@@ -19593,6 +19660,122 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "caffefantastico",
+      "name": "Caffe Fantastico",
+      "website": "https://caffefantastico.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Coffee",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico.",
+      "locationSource": "https://caffefantastico.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "caffefantastico",
+          "comment": "Her favourite coffee shop; she does not specify a branch.",
+          "startSeconds": 117.5,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "thetapabar",
+      "name": "The Tapa Bar",
+      "website": "https://tapabar.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Last Meal That Blew You Away",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico.",
+      "locationSource": "https://tapabar.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "thetapabar",
+          "comment": "She recently returned after several years and had a lovely meal.",
+          "startSeconds": 134.0,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "brentwoodbayresort",
+      "name": "Brentwood Bay Resort",
+      "website": "https://brentwoodbayresort.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Sushi",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Brentwood Bay",
+      "address": "",
+      "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico.",
+      "locationSource": "https://brentwoodbayresort.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "brentwoodbayresort",
+          "comment": "She praises the sushi at this neighbour of Sea Cider on the Saanich Peninsula.",
+          "startSeconds": 139.8,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "takenaka",
+      "name": "Takenaka",
+      "website": "https://takenaka.popmenu.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "category": "Sushi",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "East Vancouver",
+      "address": "",
+      "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico.",
+      "locationSource": "https://www.instagram.com/reel/DgtJUpTszSU/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-michelle-ardiel",
+          "placeId": "takenaka",
+          "comment": "She also recommends this East Vancouver spot, calling it excellent.",
+          "startSeconds": 143.1,
+          "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -19647,16 +19830,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 70,
+    "includedEpisodes": 71,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 6,
+    "videoOnlyEpisodes": 7,
     "chefOrCookEpisodeArticles": 25,
-    "recommendationAnswers": 851,
+    "recommendationAnswers": 858,
     "chefOrCookAnswers": 336,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 6,
+    "videosReviewed": 7,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 30
+  "spokenReviewEpisodes": 31
 }

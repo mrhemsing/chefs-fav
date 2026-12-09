@@ -853,5 +853,15 @@
     ],
     "reviewBasis": "Explicitly requested beverage-director episode; no chef/owner claim. Official reel caption identifies Dave Bulters of Cottage Hospitality. Full speech transcript and burned-in recommendation captions reviewed. Current affiliated Wind Cries Mary, Rudi and Birdman excluded; past workplaces mentioned only as career history are not recommendations. Hanks and Nowhere are wish-list answers, not visited endorsements. Nowhere retains its episode name; its old website redirects to successor Unicorn Sparkles, not treated as the same recommendation. All public comments are paraphrased summaries.",
     "affiliationSource": "https://www.instagram.com/reel/Dgqjyg6htUC/"
+  },
+  "mates-on-crates-feat-michelle-ardiel": {
+    "chefOrCook": false,
+    "includeRequestedGuest": true,
+    "excludeAffiliations": [
+      "Sea Cider Farm & Ciderhouse",
+      "Sea Cider"
+    ],
+    "reviewBasis": "Included under user request for missing new series episodes, without implying chef or owner status. Official caption identifies Michelle Ardiel as Assistant GM and Marketing Director at Sea Cider. Full transcript and burned-in recommendation captions reviewed. Sea Cider products, food and wedding offerings are current-affiliation context and excluded. Takenaka spelling confirmed by caption at 144.5 seconds. Cafe Fantastico branch unspecified; no branch invented. Brentwood Bay Resort retained at resort level as named by guest. All seven outside picks are visited recommendations; comments are paraphrases, not verbatim quotes.",
+    "affiliationSource": "https://www.instagram.com/reel/DgtJUpTszSU/"
   }
 }

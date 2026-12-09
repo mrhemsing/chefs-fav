@@ -4,6 +4,62 @@
   "method": "Signed-in public profile scrolling to visible end; stable count on eight final scrolls. Includes non-series reels. Deleted, unavailable or non-reel video posts may be absent.",
   "reels": [
     {
+      "id": "DgtJUpTszSU",
+      "url": "https://www.instagram.com/reel/DgtJUpTszSU/"
+    },
+    {
+      "id": "Dgqjyg6htUC",
+      "url": "https://www.instagram.com/reel/Dgqjyg6htUC/"
+    },
+    {
+      "id": "DggQsDxMMn0",
+      "url": "https://www.instagram.com/reel/DggQsDxMMn0/"
+    },
+    {
+      "id": "DgfgoX2xrxU",
+      "url": "https://www.instagram.com/reel/DgfgoX2xrxU/"
+    },
+    {
+      "id": "DgbHBiVMwQz",
+      "url": "https://www.instagram.com/reel/DgbHBiVMwQz/"
+    },
+    {
+      "id": "DgYbTxcSn4L",
+      "url": "https://www.instagram.com/reel/DgYbTxcSn4L/"
+    },
+    {
+      "id": "DgV9e1qMyeH",
+      "url": "https://www.instagram.com/reel/DgV9e1qMyeH/"
+    },
+    {
+      "id": "DgSopBvs2vA",
+      "url": "https://www.instagram.com/reel/DgSopBvs2vA/"
+    },
+    {
+      "id": "DgOPGB2sq3I",
+      "url": "https://www.instagram.com/reel/DgOPGB2sq3I/"
+    },
+    {
+      "id": "DgHbcP0ie5V",
+      "url": "https://www.instagram.com/reel/DgHbcP0ie5V/"
+    },
+    {
+      "id": "DgGgsWFSF91",
+      "url": "https://www.instagram.com/reel/DgGgsWFSF91/"
+    },
+    {
+      "id": "DgD75o4MPlS",
+      "url": "https://www.instagram.com/reel/DgD75o4MPlS/"
+    },
+    {
+      "id": "Df8NiHwsJnJ",
+      "url": "https://www.instagram.com/reel/Df8NiHwsJnJ/"
+    },
+    {
+      "id": "Df5ovIsMLIW",
+      "url": "https://www.instagram.com/reel/Df5ovIsMLIW/"
+    },
+    {
       "id": "Dfx6UpVsXxV",
       "url": "https://www.instagram.com/reel/Dfx6UpVsXxV/"
     },
@@ -2043,5 +2099,7 @@
       "id": "ChudmYEuebY",
       "url": "https://www.instagram.com/reel/ChudmYEuebY/"
     }
-  ]
+  ],
+  "lastRecentCheck": "2026-12-09",
+  "recentReview": "data/recent-episode-review-2026-12-08.json"
 }

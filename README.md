@@ -6,9 +6,9 @@ A sourced starting list of **British Columbia destinations recommended by chefs 
 
 **[Open the chef directory](https://chefs-fav.vercel.app/)** — a chef/restaurant-owner directory in a newest-first list (no map). Crate episode photos introduce each person and their restaurant; selecting a profile reveals that person’s outside recommendations and timestamped comments. All-picks browsing is secondary, with no popularity ranking or endorsement tally. Saved favourites stay on your device. Mobile uses a scrolling profile list and individual recommendation cards.
 
-The directory has 70 profiles; dates are labelled as episode write-up dates. There are 578 place entries, with addresses available for 186 OpenStreetMap matches. Multiple-chain locations may be unspecified by the original chef; the location note makes this explicit.
+The directory has 71 profiles; dates are labelled as episode write-up dates. There are 582 place entries, with addresses available for 186 OpenStreetMap matches. Multiple-chain locations may be unspecified by the original chef; the location note makes this explicit.
 
-- **[Chef-by-chef recommendations](CHEFS.md)** — 851 category/answer entries from 64 episode write-ups and six video-only episodes.
+- **[Chef-by-chef recommendations](CHEFS.md)** — 858 category/answer entries from 64 episode write-ups and seven video-only episodes.
 - [Spreadsheet CSV](data/recommendations.csv)
 - [Structured recommendations](data/recommendations.json)
 - [Included episodes and source links](data/episodes.json)
@@ -79,3 +79,5 @@ Brant Porter (Nov 29, 2026): explicitly requested bar-manager episode, included 
 Jeremy Hayton (Dec 3, 2026): ten caption-reviewed BC picks from the Savio Volpe episode. Nero Tondo is a wish list; affiliated Pepino’s/Banda Volpi venues and Montreal’s O’thym are excluded. FoBo is matched to existing Les Faux Bourgeois; Tama Supermarket is distinct from Como Taperia.
 
 Dave Bulters (Dec 7, 2026): explicitly requested Cottage Hospitality beverage-director episode. Eleven Victoria outside picks with caption-reviewed summaries; Hanks and Nowhere are wish-list choices. Wind Cries Mary, Rudi and Birdman are excluded as current affiliations. Nowhere retains its episode name rather than silently replacing it with the successor website’s new project.
+
+Michelle Ardiel (Dec 8, 2026): Sea Cider Assistant GM and Marketing Director, included under the requested new-episode review without implying chef/owner status. Seven caption-reviewed outside picks; Sea Cider affiliation excluded. All 14 reels since the November archive check were reconciled: one added BC episode, six already published, one Halifax episode outside BC scope, and six non-series posts. See data/recent-episode-review-2026-12-08.json; older archive review remains incomplete.
