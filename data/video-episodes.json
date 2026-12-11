@@ -163,5 +163,30 @@
       38
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "chefOrCook": true,
+    "affiliationsExcluded": [
+      "Lucky Lily Asian Brasserie",
+      "Lucky Lily",
+      "Little Lily Market",
+      "Little Lily"
+    ],
+    "displayAffiliation": "Lucky Lily Asian Brasserie · Executive Chef & Partner",
+    "articleUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "articleDate": "2026-12-10",
+    "videoUrls": [
+      "https://www.instagram.com/reel/DgySPMuMxPe/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/nicole-gomes.jpg",
+    "facePosition": [
+      72,
+      42
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

@@ -1726,6 +1726,28 @@
       "source": "https://www.instagram.com/reel/DgtJUpTszSU/",
       "episode": "https://www.instagram.com/reel/DgtJUpTszSU/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-nicole-gomes",
+      "publishedAt": "2026-12-10",
+      "name": "Nicole Gomes",
+      "affiliation": "Lucky Lily Asian Brasserie · Executive Chef & Partner",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/nicole-gomes.jpg",
+      "facePosition": [
+        72,
+        42
+      ],
+      "location": {
+        "city": "Richmond",
+        "neighbourhood": "YVR Domestic Terminal",
+        "region": "Mainland",
+        "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+        "basis": "Video at 34-38 seconds explicitly locates the interview at YVR Domestic Terminal near Gate C46, at Lucky Lily. YVR is in Richmond; publisher Vancouver caption refers to the metro area. Venue corroboration: https://news.yvr.ca/local-roots-global-appeal-at-yvrs-lucky-lily-asian-brasserie/"
+      },
+      "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+      "episode": "https://www.instagram.com/reel/DgySPMuMxPe/",
+      "home": {}
     }
   ],
   "places": [
@@ -10740,6 +10762,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-67-feat-josh-ochotorena",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Outside Vancouver",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -10761,6 +10790,14 @@
           "source": "https://www.instagram.com/reel/DbrROnaBTTL/",
           "type": "summary",
           "reviewMethod": "Spoken transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "windcriesmary",
+          "comment": "Another fun Victoria choice, singled out for its oysters.",
+          "startSeconds": 153.8,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "type": "summary"
         }
       ]
     },
@@ -10963,6 +11000,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-greg-dion",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Dying to Try",
+          "wishList": true,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -10970,7 +11014,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.restaurantkavita.com/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "kavita",
+          "comment": "The restaurant she is keen to try; this is a wish-list pick, not a report of a visit.",
+          "startSeconds": 135.1,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "dontarguepizza",
@@ -11403,6 +11456,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Last Meal That Blew You Away",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -11423,6 +11483,14 @@
           "comment": "One of the places he would send an out-of-town guest.",
           "startSeconds": 139.4,
           "source": "https://www.instagram.com/reel/DggQsDxMMn0/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "magaribyoca",
+          "comment": "Her answer for the last meal that blew her away; she describes it as a mainstay she loves.",
+          "startSeconds": 137.4,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
           "type": "summary"
         }
       ]
@@ -11915,6 +11983,13 @@
           "evidenceType": "publisher_expanded_list"
         },
         {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Korean",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
           "chefId": "mates-on-crates-feat-eleanor-waterfall",
           "category": "Fried Chicken",
           "wishList": false,
@@ -11931,7 +12006,16 @@
       "locationStatus": "OpenStreetMap match; branch not specified by chef",
       "locationSource": "https://www.openstreetmap.org/node/1247817627",
       "neighbourhoodSource": "https://opendata.vancouver.ca/explore/dataset/local-area-boundary/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "mogufriedchicken",
+          "comment": "Her pick in the Korean-food answer.",
+          "startSeconds": 142.7,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "theprincetonpubgrill",
@@ -12483,6 +12567,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-barbora-samieian",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Karaage",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -12490,7 +12581,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.temakisushi.ca/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "temakisushi",
+          "comment": "Her favourite karaage pick; she also says she loves Temaki all around.",
+          "startSeconds": 141.1,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "tojos",
@@ -16659,6 +16759,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-dom-morra",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Hidden Gem",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -16666,7 +16773,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.banhmisaigon.ca",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "banhmisaigon",
+          "comment": "Her hidden gem, praised for the best banh mi in Vancouver.",
+          "startSeconds": 145.5,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "passionegelato",
@@ -18040,6 +18156,13 @@
           "wishList": false,
           "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
           "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "category": "Outside Vancouver",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -18062,6 +18185,14 @@
           "comment": "His hidden-gem choice; he says it is a little further out of town and praises it.",
           "startSeconds": 162.4,
           "source": "https://www.instagram.com/reel/Dgqjyg6htUC/",
+          "type": "summary"
+        },
+        {
+          "chefId": "mates-on-crates-feat-nicole-gomes",
+          "placeId": "touristwinebar",
+          "comment": "A Victoria spot she describes as really fun.",
+          "startSeconds": 151.7,
+          "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
           "type": "summary"
         }
       ]
@@ -19830,16 +19961,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 71,
+    "includedEpisodes": 72,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 7,
-    "chefOrCookEpisodeArticles": 25,
-    "recommendationAnswers": 858,
-    "chefOrCookAnswers": 336,
+    "videoOnlyEpisodes": 8,
+    "chefOrCookEpisodeArticles": 26,
+    "recommendationAnswers": 865,
+    "chefOrCookAnswers": 343,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 7,
+    "videosReviewed": 8,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 31
+  "spokenReviewEpisodes": 32
 }

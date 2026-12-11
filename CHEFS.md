@@ -1428,3 +1428,18 @@ Excluded affiliations: Sea Cider Farm & Ciderhouse, Sea Cider.
 | Wine Bar | Bodega | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
 | Cocktail Bar | Humboldt | [Video](https://www.instagram.com/reel/DgtJUpTszSU/) |
 
+## Nicole Gomes
+
+[Reviewed video](https://www.instagram.com/reel/DgySPMuMxPe/) · [Episode](https://www.instagram.com/reel/DgySPMuMxPe/)
+Excluded affiliations: Lucky Lily Asian Brasserie, Lucky Lily, Little Lily Market, Little Lily.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Dying to Try | Kavita | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Last Meal That Blew You Away | Magari by Oca | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Karaage | Temaki Sushi | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Korean | Mogu Fried Chicken | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Hidden Gem | Banh Mi Saigon | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Outside Vancouver | Tourist Wine Bar | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+| Outside Vancouver | Wind Cries Mary | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
+

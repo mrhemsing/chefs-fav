@@ -899,5 +899,82 @@
     "startSeconds": 154.6,
     "experience": "recommendation",
     "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Kavita",
+    "category": "Dying to Try",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.restaurantkavita.com/",
+    "comment": "The restaurant she is keen to try; this is a wish-list pick, not a report of a visit.",
+    "startSeconds": 135.1,
+    "experience": "wish_list_not_visited",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Magari by Oca",
+    "category": "Last Meal That Blew You Away",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.instagram.com/magari_by_oca/",
+    "comment": "Her answer for the last meal that blew her away; she describes it as a mainstay she loves.",
+    "startSeconds": 137.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Temaki Sushi",
+    "category": "Karaage",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.temakisushi.ca/",
+    "comment": "Her favourite karaage pick; she also says she loves Temaki all around.",
+    "startSeconds": 141.1,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Mogu Fried Chicken",
+    "category": "Korean",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.eatmogu.com/",
+    "comment": "Her pick in the Korean-food answer.",
+    "startSeconds": 142.7,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Banh Mi Saigon",
+    "category": "Hidden Gem",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.banhmisaigon.ca",
+    "comment": "Her hidden gem, praised for the best banh mi in Vancouver.",
+    "startSeconds": 145.5,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Tourist Wine Bar",
+    "category": "Outside Vancouver",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "http://www.touristwinebar.com/",
+    "comment": "A Victoria spot she describes as really fun.",
+    "startSeconds": 151.7,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "name": "Wind Cries Mary",
+    "category": "Outside Vancouver",
+    "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "website": "https://www.windcriesmary.ca/",
+    "comment": "Another fun Victoria choice, singled out for its oysters.",
+    "startSeconds": 153.8,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
   }
 ]

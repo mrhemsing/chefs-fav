@@ -863,5 +863,17 @@
     ],
     "reviewBasis": "Included under user request for missing new series episodes, without implying chef or owner status. Official caption identifies Michelle Ardiel as Assistant GM and Marketing Director at Sea Cider. Full transcript and burned-in recommendation captions reviewed. Sea Cider products, food and wedding offerings are current-affiliation context and excluded. Takenaka spelling confirmed by caption at 144.5 seconds. Cafe Fantastico branch unspecified; no branch invented. Brentwood Bay Resort retained at resort level as named by guest. All seven outside picks are visited recommendations; comments are paraphrases, not verbatim quotes.",
     "affiliationSource": "https://www.instagram.com/reel/DgtJUpTszSU/"
+  },
+  "mates-on-crates-feat-nicole-gomes": {
+    "chefOrCook": true,
+    "includeOwner": true,
+    "excludeAffiliations": [
+      "Lucky Lily Asian Brasserie",
+      "Lucky Lily",
+      "Little Lily Market",
+      "Little Lily"
+    ],
+    "reviewBasis": "Full episode transcript and burned-in recommendation captions reviewed. Publisher identifies Nicole Gomes as Executive Chef and Partner of Lucky Lily Asian Brasserie. Own Lucky Lily and Little Lily offerings excluded. Kavita is explicitly a dying-to-try wish-list answer. Seven outside picks; Temaki, Magari by Oca and Mogu spellings checked visually. Comments are paraphrases, not verbatim quotes.",
+    "affiliationSource": "https://www.instagram.com/reel/DgySPMuMxPe/"
   }
 }

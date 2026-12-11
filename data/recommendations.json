@@ -19740,5 +19740,173 @@
     "locationEvidence": "BC venue identity checked against video caption and restaurant context",
     "comment": "She singles it out for doing interesting things with cocktails.",
     "startSeconds": 154.6
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Dying to Try",
+    "recommendation": "Kavita",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "wish_list_not_visited",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Kavita",
+        "url": "https://www.restaurantkavita.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "The restaurant she is keen to try; this is a wish-list pick, not a report of a visit.",
+    "startSeconds": 135.1
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Last Meal That Blew You Away",
+    "recommendation": "Magari by Oca",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Magari by Oca",
+        "url": "https://www.instagram.com/magari_by_oca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her answer for the last meal that blew her away; she describes it as a mainstay she loves.",
+    "startSeconds": 137.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Karaage",
+    "recommendation": "Temaki Sushi",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Temaki Sushi",
+        "url": "https://www.temakisushi.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her favourite karaage pick; she also says she loves Temaki all around.",
+    "startSeconds": 141.1
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Korean",
+    "recommendation": "Mogu Fried Chicken",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Mogu Fried Chicken",
+        "url": "https://www.eatmogu.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her pick in the Korean-food answer.",
+    "startSeconds": 142.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Hidden Gem",
+    "recommendation": "Banh Mi Saigon",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Banh Mi Saigon",
+        "url": "https://www.banhmisaigon.ca"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Her hidden gem, praised for the best banh mi in Vancouver.",
+    "startSeconds": 145.5
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Outside Vancouver",
+    "recommendation": "Tourist Wine Bar",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Tourist Wine Bar",
+        "url": "http://www.touristwinebar.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "A Victoria spot she describes as really fun.",
+    "startSeconds": 151.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-nicole-gomes",
+    "guest": "Nicole Gomes",
+    "episodeGuest": "Nicole Gomes",
+    "chefOrCook": true,
+    "category": "Outside Vancouver",
+    "recommendation": "Wind Cries Mary",
+    "sourceUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "videoUrl": "https://www.instagram.com/reel/DgySPMuMxPe/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Wind Cries Mary",
+        "url": "https://www.windcriesmary.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Another fun Victoria choice, singled out for its oysters.",
+    "startSeconds": 153.8
   }
 ]
