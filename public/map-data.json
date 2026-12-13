@@ -1748,6 +1748,28 @@
       "source": "https://www.instagram.com/reel/DgySPMuMxPe/",
       "episode": "https://www.instagram.com/reel/DgySPMuMxPe/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-kade-russell",
+      "publishedAt": "2026-12-13",
+      "name": "Kade Russell",
+      "affiliation": "Clive’s Classic Lounge · Bar Manager",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/kade-russell.jpg",
+      "facePosition": [
+        72,
+        42
+      ],
+      "location": {
+        "city": "Victoria",
+        "neighbourhood": "Downtown",
+        "region": "Vancouver Island",
+        "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+        "basis": "Publisher and interview introduction identify Clive’s Classic Lounge at Chateau Victoria in downtown Victoria."
+      },
+      "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+      "episode": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+      "home": {}
     }
   ],
   "places": [
@@ -19907,6 +19929,238 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "chicken649",
+      "name": "Chicken 649",
+      "website": "https://chicken649.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Fried Chicken",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://chicken649.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "chicken649",
+          "comment": "His favourite spot for fried chicken.",
+          "startSeconds": 109.1,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "chobapsushibar",
+      "name": "Chobap Sushi Bar",
+      "website": "https://chobapsushibar.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Last Meal That Blew You Away",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://chobapsushibar.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "chobapsushibar",
+          "comment": "The omakase stood out to Kade as an experience unlike anything else on the Island.",
+          "startSeconds": 112.6,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "bartholomewspub",
+      "name": "Bartholomew’s Pub",
+      "website": "https://www.bartholomewspub.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Hidden Gem",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://www.bartholomewspub.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "bartholomewspub",
+          "comment": "His hidden gem is a pub that’s close to his heart.",
+          "startSeconds": 125.5,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "stonegroundpizzacompany",
+      "name": "Stone Ground Pizza Company",
+      "website": "https://www.stonegroundpizzaco.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Pizza",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Victoria",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://www.stonegroundpizzaco.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "stonegroundpizzacompany",
+          "comment": "His pick for pizza in Victoria.",
+          "startSeconds": 127.8,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "thefarmersdaughter",
+      "name": "The Farmer’s Daughter",
+      "website": "https://thefarmersdaughter.co/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Foodie Day on Vancouver Island",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Sidney",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://thefarmersdaughter.co/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "thefarmersdaughter",
+          "comment": "Start in Sidney at 11 a.m. with a grilled cheese sandwich and a flight of wine.",
+          "startSeconds": 134.3,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "victoriadistillers",
+      "name": "Victoria Distillers",
+      "website": "https://victoriadistillers.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Foodie Day on Vancouver Island",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Sidney",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://victoriadistillers.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "victoriadistillers",
+          "comment": "Next, taste the Empress gins and the distillery’s new vodka.",
+          "startSeconds": 138.6,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "jacksonthewater",
+      "name": "Jacks on the Water",
+      "website": "https://www.jacksotw.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Foodie Day on Vancouver Island",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Sidney",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://www.jacksotw.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "jacksonthewater",
+          "comment": "Stop for a quick beer and a chat by the water.",
+          "startSeconds": 144.1,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "atelier",
+      "name": "Atelier",
+      "website": "https://www.ateliersidney.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "category": "Foodie Day on Vancouver Island",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Sidney",
+      "address": "",
+      "locationStatus": "City checked against venue listing and episode context.",
+      "locationSource": "https://www.ateliersidney.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-kade-russell",
+          "placeId": "atelier",
+          "comment": "Finish with dinner in downtown Sidney. Kade rates the food among his favourites in town.",
+          "startSeconds": 149.3,
+          "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -19961,16 +20215,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 72,
+    "includedEpisodes": 73,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 8,
+    "videoOnlyEpisodes": 9,
     "chefOrCookEpisodeArticles": 26,
-    "recommendationAnswers": 865,
+    "recommendationAnswers": 873,
     "chefOrCookAnswers": 343,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 8,
+    "videosReviewed": 9,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 32
+  "spokenReviewEpisodes": 33
 }

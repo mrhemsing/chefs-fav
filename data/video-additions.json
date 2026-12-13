@@ -976,5 +976,93 @@
     "startSeconds": 153.8,
     "experience": "recommendation",
     "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Chicken 649",
+    "category": "Fried Chicken",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://chicken649.ca/",
+    "comment": "His favourite spot for fried chicken.",
+    "startSeconds": 109.1,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Chobap Sushi Bar",
+    "category": "Last Meal That Blew You Away",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://chobapsushibar.com/",
+    "comment": "The omakase stood out to Kade as an experience unlike anything else on the Island.",
+    "startSeconds": 112.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Bartholomew’s Pub",
+    "category": "Hidden Gem",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://www.bartholomewspub.com/",
+    "comment": "His hidden gem is a pub that’s close to his heart.",
+    "startSeconds": 125.5,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Stone Ground Pizza Company",
+    "category": "Pizza",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://www.stonegroundpizzaco.com/",
+    "comment": "His pick for pizza in Victoria.",
+    "startSeconds": 127.8,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "The Farmer’s Daughter",
+    "category": "Foodie Day on Vancouver Island",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://thefarmersdaughter.co/",
+    "comment": "Start in Sidney at 11 a.m. with a grilled cheese sandwich and a flight of wine.",
+    "startSeconds": 134.3,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Victoria Distillers",
+    "category": "Foodie Day on Vancouver Island",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://victoriadistillers.com/",
+    "comment": "Next, taste the Empress gins and the distillery’s new vodka.",
+    "startSeconds": 138.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Jacks on the Water",
+    "category": "Foodie Day on Vancouver Island",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://www.jacksotw.com/",
+    "comment": "Stop for a quick beer and a chat by the water.",
+    "startSeconds": 144.1,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-kade-russell",
+    "name": "Atelier",
+    "category": "Foodie Day on Vancouver Island",
+    "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "website": "https://www.ateliersidney.ca/",
+    "comment": "Finish with dinner in downtown Sidney. Kade rates the food among his favourites in town.",
+    "startSeconds": 149.3,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
   }
 ]

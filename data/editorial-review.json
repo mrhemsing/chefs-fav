@@ -875,5 +875,16 @@
     ],
     "reviewBasis": "Full episode transcript and burned-in recommendation captions reviewed. Publisher identifies Nicole Gomes as Executive Chef and Partner of Lucky Lily Asian Brasserie. Own Lucky Lily and Little Lily offerings excluded. Kavita is explicitly a dying-to-try wish-list answer. Seven outside picks; Temaki, Magari by Oca and Mogu spellings checked visually. Comments are paraphrases, not verbatim quotes.",
     "affiliationSource": "https://www.instagram.com/reel/DgySPMuMxPe/"
+  },
+  "mates-on-crates-feat-kade-russell": {
+    "chefOrCook": false,
+    "includeRequestedGuest": true,
+    "excludeAffiliations": [
+      "Clive’s Classic Lounge",
+      "Chateau Victoria",
+      "Vista 18"
+    ],
+    "reviewBasis": "Full episode transcript and burned-in recommendation captions reviewed. Publisher identifies Kade Russell as bar manager, explicitly requested guest. Four Victoria picks and four Sidney itinerary stops. Marilena is background only. Hotel venues excluded. Comments paraphrased.",
+    "affiliationSource": "https://www.instagram.com/reel/Dg6AmhzsW4F/"
   }
 }

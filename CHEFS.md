@@ -1443,3 +1443,19 @@ Excluded affiliations: Lucky Lily Asian Brasserie, Lucky Lily, Little Lily Marke
 | Outside Vancouver | Tourist Wine Bar | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
 | Outside Vancouver | Wind Cries Mary | [Video](https://www.instagram.com/reel/DgySPMuMxPe/) |
 
+## Kade Russell
+
+[Reviewed video](https://www.instagram.com/reel/Dg6AmhzsW4F/) · [Episode](https://www.instagram.com/reel/Dg6AmhzsW4F/)
+Excluded affiliations: Clive’s Classic Lounge, Chateau Victoria, Vista 18.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Fried Chicken | Chicken 649 | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Last Meal That Blew You Away | Chobap Sushi Bar | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Hidden Gem | Bartholomew’s Pub | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Pizza | Stone Ground Pizza Company | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Foodie Day on Vancouver Island | The Farmer’s Daughter | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Foodie Day on Vancouver Island | Victoria Distillers | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Foodie Day on Vancouver Island | Jacks on the Water | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+| Foodie Day on Vancouver Island | Atelier | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
+

@@ -4680,5 +4680,45 @@
     "address": "",
     "locationSource": "https://www.instagram.com/reel/DgtJUpTszSU/",
     "locationStatus": "Locality confirmed from episode context and business source; no coordinates inferred. Branch unspecified for Caffe Fantastico."
+  },
+  "chicken649": {
+    "city": "Victoria",
+    "locationSource": "https://chicken649.ca/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "chobapsushibar": {
+    "city": "Victoria",
+    "locationSource": "https://chobapsushibar.com/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "bartholomewspub": {
+    "city": "Victoria",
+    "locationSource": "https://www.bartholomewspub.com/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "stonegroundpizzacompany": {
+    "city": "Victoria",
+    "locationSource": "https://www.stonegroundpizzaco.com/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "thefarmersdaughter": {
+    "city": "Sidney",
+    "locationSource": "https://thefarmersdaughter.co/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "victoriadistillers": {
+    "city": "Sidney",
+    "locationSource": "https://victoriadistillers.com/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "jacksonthewater": {
+    "city": "Sidney",
+    "locationSource": "https://www.jacksotw.com/",
+    "locationStatus": "City checked against venue listing and episode context."
+  },
+  "atelier": {
+    "city": "Sidney",
+    "locationSource": "https://www.ateliersidney.ca/",
+    "locationStatus": "City checked against venue listing and episode context."
   }
 }

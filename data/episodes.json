@@ -1260,5 +1260,30 @@
     ],
     "dateLabel": "EPISODE VIDEO",
     "recommendationCount": 7
+  },
+  {
+    "id": "mates-on-crates-feat-kade-russell",
+    "guest": "Kade Russell",
+    "chefOrCook": false,
+    "affiliationsExcluded": [
+      "Clive’s Classic Lounge",
+      "Chateau Victoria",
+      "Vista 18"
+    ],
+    "displayAffiliation": "Clive’s Classic Lounge · Bar Manager",
+    "articleUrl": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
+    "articleDate": "2026-12-13",
+    "videoUrls": [
+      "https://www.instagram.com/reel/Dg6AmhzsW4F/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/kade-russell.jpg",
+    "facePosition": [
+      72,
+      42
+    ],
+    "dateLabel": "EPISODE VIDEO",
+    "recommendationCount": 8
   }
 ]
