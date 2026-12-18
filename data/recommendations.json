@@ -20100,5 +20100,240 @@
     "locationEvidence": "BC venue identity checked against video caption and restaurant context",
     "comment": "Finish with dinner in downtown Sidney. Kade rates the food among his favourites in town.",
     "startSeconds": 149.3
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot (Main Street)",
+    "recommendation": "Ramen Danbo",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Ramen Danbo",
+        "url": "https://ramendanbo.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Mukhi points out the new Main Street outpost across from the pub.",
+    "startSeconds": 129.2
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot (Main Street)",
+    "recommendation": "Liberty Bakery",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Liberty Bakery",
+        "url": "https://www.liberty-bakery.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "A nearby café just down the street from Hero’s Welcome.",
+    "startSeconds": 131.6
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot (Main Street)",
+    "recommendation": "Lila",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Lila",
+        "url": "https://www.lilarestaurant.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Mukhi names Lila as the restaurant right next door.",
+    "startSeconds": 133.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot (Main Street)",
+    "recommendation": "Acorn",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Acorn",
+        "url": "https://www.theacornrestaurant.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Another of the restaurants Mukhi highlights around Main and 23rd.",
+    "startSeconds": 134.7
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Coffee Shop",
+    "recommendation": "Coco et Olive",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Coco et Olive",
+        "url": "https://www.restaurantji.com/bc/vancouver/coco-et-olive-/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His favourite coffee shop by a wide margin.",
+    "startSeconds": 136.6
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Food Neighbourhood",
+    "recommendation": "Fraserhood",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Mukhi picks Fraser Street and singles out a recent meal at Maria Celeste.",
+    "startSeconds": 139.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Neighbourhood Spot (Fraserhood)",
+    "recommendation": "Maria Celeste",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Maria Celeste",
+        "url": "https://www.mariaceleste.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "A recent visit to this Portuguese restaurant was the highlight of his Fraser Street answer.",
+    "startSeconds": 140.4
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Hidden Gem",
+    "recommendation": "Ferda Donair",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Ferda Donair",
+        "url": "https://www.ferdadonair.ca/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "Mukhi recommends the Alberta-style donair from this delivery kitchen on Uber Eats.",
+    "startSeconds": 144.3
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Italian",
+    "recommendation": "Di Beppe",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Di Beppe",
+        "url": "https://www.dibeppe.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "His first choice for Italian food.",
+    "startSeconds": 150.0
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "episodeGuest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "category": "Italian",
+    "recommendation": "Lucia on Main",
+    "sourceUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "videoUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "experience": "recommendation",
+    "region": "British Columbia",
+    "kind": "named_place_or_business",
+    "venueLinks": [
+      {
+        "name": "Lucia on Main",
+        "url": "https://www.luciaonmain.com/"
+      }
+    ],
+    "locationEvidence": "BC venue identity checked against video caption and restaurant context",
+    "comment": "A close second to Di Beppe for Italian.",
+    "startSeconds": 150.6
   }
 ]

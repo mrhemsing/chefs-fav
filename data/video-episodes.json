@@ -212,5 +212,28 @@
       42
     ],
     "dateLabel": "EPISODE VIDEO"
+  },
+  {
+    "id": "mates-on-crates-feat-mukhi-abdi",
+    "guest": "Mukhi Abdi",
+    "chefOrCook": false,
+    "affiliationsExcluded": [
+      "Hero’s Welcome",
+      "Bannister Provisions"
+    ],
+    "displayAffiliation": "Hero’s Welcome · General Manager",
+    "articleUrl": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "articleDate": "2026-12-17",
+    "videoUrls": [
+      "https://www.instagram.com/reel/DhETxPiMbE5/"
+    ],
+    "evidenceType": "video_transcript_and_caption_review",
+    "videoReviewed": true,
+    "image": "/images/mukhi-abdi.jpg",
+    "facePosition": [
+      72,
+      42
+    ],
+    "dateLabel": "EPISODE VIDEO"
   }
 ]

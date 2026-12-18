@@ -1459,3 +1459,21 @@ Excluded affiliations: Clive’s Classic Lounge, Chateau Victoria, Vista 18.
 | Foodie Day on Vancouver Island | Jacks on the Water | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
 | Foodie Day on Vancouver Island | Atelier | [Video](https://www.instagram.com/reel/Dg6AmhzsW4F/) |
 
+## Mukhi Abdi
+
+[Reviewed video](https://www.instagram.com/reel/DhETxPiMbE5/) · [Episode](https://www.instagram.com/reel/DhETxPiMbE5/)
+Excluded affiliations: Hero’s Welcome, Bannister Provisions.
+
+| Recommendation category | Pick | Source |
+|---|---|---|
+| Neighbourhood Spot (Main Street) | Ramen Danbo | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Neighbourhood Spot (Main Street) | Liberty Bakery | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Neighbourhood Spot (Main Street) | Lila | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Neighbourhood Spot (Main Street) | Acorn | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Coffee Shop | Coco et Olive | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Food Neighbourhood | Fraserhood | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Neighbourhood Spot (Fraserhood) | Maria Celeste | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Hidden Gem | Ferda Donair | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Italian | Di Beppe | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+| Italian | Lucia on Main | [Video](https://www.instagram.com/reel/DhETxPiMbE5/) |
+

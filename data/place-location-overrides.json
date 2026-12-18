@@ -4720,5 +4720,30 @@
     "city": "Sidney",
     "locationSource": "https://www.ateliersidney.ca/",
     "locationStatus": "City checked against venue listing and episode context."
+  },
+  "lila": {
+    "city": "Riley Park · Vancouver",
+    "locationSource": "https://www.lilarestaurant.ca/",
+    "locationStatus": "Neighbourhood checked against venue address."
+  },
+  "cocoetolive": {
+    "city": "Riley Park · Vancouver",
+    "locationSource": "https://www.restaurantji.com/bc/vancouver/coco-et-olive-/",
+    "locationStatus": "Neighbourhood checked against venue address."
+  },
+  "mariaceleste": {
+    "city": "Fraserhood · Vancouver",
+    "locationSource": "https://www.mariaceleste.ca/",
+    "locationStatus": "Neighbourhood checked against venue address."
+  },
+  "ferdadonair": {
+    "city": "Strathcona · Vancouver",
+    "locationSource": "https://opengovca.com/vancouver-business/26-312198",
+    "locationStatus": "Delivery kitchen, not a storefront; https://strathconabia.com/listings/b3-collective-commissary-kitchen/"
+  },
+  "luciaonmain": {
+    "city": "Mount Pleasant · Vancouver",
+    "locationSource": "https://www.luciaonmain.com/",
+    "locationStatus": "Neighbourhood checked against venue address."
   }
 }

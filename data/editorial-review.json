@@ -886,5 +886,15 @@
     ],
     "reviewBasis": "Full episode transcript and burned-in recommendation captions reviewed. Publisher identifies Kade Russell as bar manager, explicitly requested guest. Four Victoria picks and four Sidney itinerary stops. Marilena is background only. Hotel venues excluded. Comments paraphrased.",
     "affiliationSource": "https://www.instagram.com/reel/Dg6AmhzsW4F/"
+  },
+  "mates-on-crates-feat-mukhi-abdi": {
+    "chefOrCook": false,
+    "includeRequestedGuest": true,
+    "excludeAffiliations": [
+      "Hero’s Welcome",
+      "Bannister Provisions"
+    ],
+    "reviewBasis": "Full episode transcript and burned-in recommendation captions reviewed. Publisher identifies Mukhi Abdi as general manager, explicitly requested guest. Four Main Street neighbours, coffee, Fraserhood and Maria Celeste, Ferda, two Italian picks. Own pub and takeout offerings excluded; raffle sponsor not a pick. Comments paraphrased.",
+    "affiliationSource": "https://www.instagram.com/reel/DhETxPiMbE5/"
   }
 }

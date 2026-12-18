@@ -1064,5 +1064,115 @@
     "startSeconds": 149.3,
     "experience": "recommendation",
     "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Ramen Danbo",
+    "category": "Neighbourhood Spot (Main Street)",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://ramendanbo.com/",
+    "comment": "Mukhi points out the new Main Street outpost across from the pub.",
+    "startSeconds": 129.2,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Liberty Bakery",
+    "category": "Neighbourhood Spot (Main Street)",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.liberty-bakery.com/",
+    "comment": "A nearby café just down the street from Hero’s Welcome.",
+    "startSeconds": 131.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Lila",
+    "category": "Neighbourhood Spot (Main Street)",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.lilarestaurant.ca/",
+    "comment": "Mukhi names Lila as the restaurant right next door.",
+    "startSeconds": 133.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Acorn",
+    "category": "Neighbourhood Spot (Main Street)",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.theacornrestaurant.ca/",
+    "comment": "Another of the restaurants Mukhi highlights around Main and 23rd.",
+    "startSeconds": 134.7,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Coco et Olive",
+    "category": "Coffee Shop",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.restaurantji.com/bc/vancouver/coco-et-olive-/",
+    "comment": "His favourite coffee shop by a wide margin.",
+    "startSeconds": 136.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Fraserhood",
+    "category": "Food Neighbourhood",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "",
+    "comment": "Mukhi picks Fraser Street and singles out a recent meal at Maria Celeste.",
+    "startSeconds": 139.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Maria Celeste",
+    "category": "Neighbourhood Spot (Fraserhood)",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.mariaceleste.ca/",
+    "comment": "A recent visit to this Portuguese restaurant was the highlight of his Fraser Street answer.",
+    "startSeconds": 140.4,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Ferda Donair",
+    "category": "Hidden Gem",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.ferdadonair.ca/",
+    "comment": "Mukhi recommends the Alberta-style donair from this delivery kitchen on Uber Eats.",
+    "startSeconds": 144.3,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Di Beppe",
+    "category": "Italian",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.dibeppe.com/",
+    "comment": "His first choice for Italian food.",
+    "startSeconds": 150.0,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
+  },
+  {
+    "episodeId": "mates-on-crates-feat-mukhi-abdi",
+    "name": "Lucia on Main",
+    "category": "Italian",
+    "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+    "website": "https://www.luciaonmain.com/",
+    "comment": "A close second to Di Beppe for Italian.",
+    "startSeconds": 150.6,
+    "experience": "recommendation",
+    "reviewMethod": "Full speech transcript and burned-in recommendation captions reviewed; paraphrased summary, not a verbatim quote."
   }
 ]

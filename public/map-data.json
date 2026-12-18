@@ -1770,6 +1770,28 @@
       "source": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
       "episode": "https://www.instagram.com/reel/Dg6AmhzsW4F/",
       "home": {}
+    },
+    {
+      "id": "mates-on-crates-feat-mukhi-abdi",
+      "publishedAt": "2026-12-17",
+      "name": "Mukhi Abdi",
+      "affiliation": "Hero’s Welcome · General Manager",
+      "dateLabel": "EPISODE VIDEO",
+      "image": "/images/mukhi-abdi.jpg",
+      "facePosition": [
+        72,
+        42
+      ],
+      "location": {
+        "city": "Vancouver",
+        "neighbourhood": "Riley Park",
+        "region": "Mainland",
+        "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+        "basis": "Main and 23rd at 125.7s, 3917 Main St per https://www.heros-welcome.com/"
+      },
+      "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+      "episode": "https://www.instagram.com/reel/DhETxPiMbE5/",
+      "home": {}
     }
   ],
   "places": [
@@ -6088,6 +6110,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-richard-mah",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Neighbourhood Spot (Main Street)",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": null,
@@ -6107,6 +6136,14 @@
           "source": "https://www.instagram.com/reel/Da3xXX0Bdvs/",
           "type": "summary",
           "reviewMethod": "Spoken transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "ramendanbo",
+          "comment": "Mukhi points out the new Main Street outpost across from the pub.",
+          "startSeconds": 129.2,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
         }
       ]
     },
@@ -6346,6 +6383,14 @@
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-roger-ma",
           "evidenceType": "publisher_expanded_list",
           "neighbourhoodContext": "Named as a favourite food neighbourhood. More detail on why they chose it is not yet available in this guide."
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Food Neighbourhood",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review",
+          "neighbourhoodContext": "Neighbourhood Spot (Fraserhood): Maria Celeste."
         }
       ],
       "coordinates": null,
@@ -6353,7 +6398,16 @@
       "address": "",
       "locationStatus": "Geographic destination named by publisher; not a single street address.",
       "locationSource": "https://chefsfav.com/blog/mates-on-crates-feat-james-heras",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "fraserhood",
+          "comment": "Mukhi picks Fraser Street and singles out a recent meal at Maria Celeste.",
+          "startSeconds": 139.4,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "churchstexaschicken",
@@ -9677,6 +9731,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-abbie-gluvic",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Neighbourhood Spot (Main Street)",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -9699,6 +9760,14 @@
           "source": "https://www.instagram.com/reel/Dc18WnIBJFk/",
           "type": "summary",
           "reviewMethod": "Spoken transcript reviewed; venue identity cross-checked against official expanded list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "libertybakery",
+          "comment": "A nearby café just down the street from Hero’s Welcome.",
+          "startSeconds": 131.6,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
         }
       ]
     },
@@ -10360,6 +10429,13 @@
           "wishList": false,
           "source": "https://chefsfav.com/blog/mates-on-crates-feat-eleanor-waterfall",
           "evidenceType": "publisher_expanded_list"
+        },
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Italian",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
         }
       ],
       "coordinates": [
@@ -10372,7 +10448,16 @@
       "locationStatus": "OpenStreetMap match; branch not specified by chef Specific local neighbourhood normalized from the venue street location.",
       "matchedName": "Di Beppe",
       "coordinateSource": "https://www.openstreetmap.org/node/9371329417",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "dibeppe",
+          "comment": "His first choice for Italian food.",
+          "startSeconds": 150.0,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "thewildbunch",
@@ -16756,6 +16841,13 @@
           "evidenceType": "publisher_expanded_list"
         },
         {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Neighbourhood Spot (Main Street)",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        },
+        {
           "chefId": "mates-on-crates-feat-tannis-ling",
           "category": "Last Meal That Blew Them Away",
           "wishList": false,
@@ -16768,7 +16860,16 @@
       "address": "",
       "locationStatus": "Venue website address or neighbourhood reviewed 2026-11-17; neighbourhood standardized from street location.",
       "locationSource": "https://www.theacornrestaurant.ca/",
-      "comments": []
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "acorn",
+          "comment": "Another of the restaurants Mukhi highlights around Main and 23rd.",
+          "startSeconds": 134.7,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
     },
     {
       "id": "banhmisaigon",
@@ -20161,6 +20262,151 @@
           "type": "summary"
         }
       ]
+    },
+    {
+      "id": "lila",
+      "name": "Lila",
+      "website": "https://www.lilarestaurant.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Neighbourhood Spot (Main Street)",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Riley Park · Vancouver",
+      "address": "",
+      "locationStatus": "Neighbourhood checked against venue address.",
+      "locationSource": "https://www.lilarestaurant.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "lila",
+          "comment": "Mukhi names Lila as the restaurant right next door.",
+          "startSeconds": 133.4,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "cocoetolive",
+      "name": "Coco et Olive",
+      "website": "https://www.restaurantji.com/bc/vancouver/coco-et-olive-/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Coffee Shop",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Riley Park · Vancouver",
+      "address": "",
+      "locationStatus": "Neighbourhood checked against venue address.",
+      "locationSource": "https://www.restaurantji.com/bc/vancouver/coco-et-olive-/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "cocoetolive",
+          "comment": "His favourite coffee shop by a wide margin.",
+          "startSeconds": 136.6,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "mariaceleste",
+      "name": "Maria Celeste",
+      "website": "https://www.mariaceleste.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Neighbourhood Spot (Fraserhood)",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Fraserhood · Vancouver",
+      "address": "",
+      "locationStatus": "Neighbourhood checked against venue address.",
+      "locationSource": "https://www.mariaceleste.ca/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "mariaceleste",
+          "comment": "A recent visit to this Portuguese restaurant was the highlight of his Fraser Street answer.",
+          "startSeconds": 140.4,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "ferdadonair",
+      "name": "Ferda Donair",
+      "website": "https://www.ferdadonair.ca/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Hidden Gem",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Strathcona · Vancouver",
+      "address": "",
+      "locationStatus": "Delivery kitchen, not a storefront; https://strathconabia.com/listings/b3-collective-commissary-kitchen/",
+      "locationSource": "https://opengovca.com/vancouver-business/26-312198",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "ferdadonair",
+          "comment": "Mukhi recommends the Alberta-style donair from this delivery kitchen on Uber Eats.",
+          "startSeconds": 144.3,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
+    },
+    {
+      "id": "luciaonmain",
+      "name": "Lucia on Main",
+      "website": "https://www.luciaonmain.com/",
+      "mentions": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "category": "Italian",
+          "wishList": false,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "evidenceType": "video_transcript_and_caption_review"
+        }
+      ],
+      "coordinates": null,
+      "city": "Mount Pleasant · Vancouver",
+      "address": "",
+      "locationStatus": "Neighbourhood checked against venue address.",
+      "locationSource": "https://www.luciaonmain.com/",
+      "comments": [
+        {
+          "chefId": "mates-on-crates-feat-mukhi-abdi",
+          "placeId": "luciaonmain",
+          "comment": "A close second to Di Beppe for Italian.",
+          "startSeconds": 150.6,
+          "source": "https://www.instagram.com/reel/DhETxPiMbE5/",
+          "type": "summary"
+        }
+      ]
     }
   ],
   "placeAliases": {
@@ -20215,16 +20461,16 @@
     "asOf": "2026-11-17",
     "region": "British Columbia",
     "officialEpisodeArticlesInventoried": 99,
-    "includedEpisodes": 73,
+    "includedEpisodes": 74,
     "includedEpisodeArticles": 64,
-    "videoOnlyEpisodes": 9,
+    "videoOnlyEpisodes": 10,
     "chefOrCookEpisodeArticles": 26,
-    "recommendationAnswers": 873,
+    "recommendationAnswers": 883,
     "chefOrCookAnswers": 343,
     "excludedEntries": 173,
     "unresolvedEntries": 0,
-    "videosReviewed": 9,
+    "videosReviewed": 10,
     "completeVideoInventory": false
   },
-  "spokenReviewEpisodes": 33
+  "spokenReviewEpisodes": 34
 }
